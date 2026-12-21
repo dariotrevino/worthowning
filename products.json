@@ -202,32 +202,21 @@
       ]
     },
     {
-      "tags": [],
-      "store": "Amazon",
-      "brand": "Samsonite",
-      "name": "Proxis Global Carry-On Spinner",
-      "slug": "samsonite-proxis-global-carry-on-spinner",
-      "cat": "carry",
-      "url": "https://www.amazon.com/dp/B0DT4MX1YT",
-      "image": "images/samsonite-proxis-carry-on.webp",
-      "why": [
-        "A 22 x 14 x 9 inch hardside carry on that weighs about 4.6 pounds. The shell is Roxkin, Samsonite's multi layered material that is light, strong, and bounces back into shape.",
-        "Double suspension spinner wheels, a TSA lock, a hidden expansion zipper, and a built in USB port. Samsonite backs it with a limited 10 year global warranty."
-      ]
-    },
-    {
       "brand": "Travelpro",
-      "name": "Maxlite Air V2 Hardside Expandable Carry-On, Black, 19-Inch",
+      "name": "Maxlite Air V2 Hardside Compact Carry-On, Black, 19-Inch",
       "slug": "travelpro-maxlite-air-v2-hardside-carry-on",
       "cat": "carry",
-      "store": "Travelpro",
-      "url": "https://travelpro.com/products/maxlite%C2%AE-air-v2-carry-on-hardside-spinner",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0DYL5F7QL",
       "tags": [],
       "why": [
-        "A hardside spinner from Travelpro, the brand a Northwest Airlines pilot started after inventing the rolling carry-on in 1987. The case is 19.75 by 13.75 by 9.5 inches, weighs 6.7 pounds, and expands when you need a little more room.",
-        "Travelpro sizer-tests it against the overhead bins of most major US airlines, so it fits without a fight at the gate. Fully expanded it may go over some airlines' limits, so zip it back in before you fly."
+        "A hardside spinner from Travelpro, the brand a Northwest Airlines pilot started after inventing the rolling carry-on in 1987. The polycarbonate shell flexes on impact to resist cracking, and the whole case weighs 6.4 pounds.",
+        "It measures 22 by 14 by 9 inches with the wheels and handle, which is the carry-on limit on American, Delta and United. It expands 2 inches when you need more room, but zip it back in before you fly. Travelpro backs it with a limited lifetime warranty."
       ],
-      "image": "images/travelpro-maxlite-air-v2.webp"
+      "image": "images/travelpro-maxlite-air-v2.webp",
+      "old_slugs": [
+        "samsonite-proxis-global-carry-on-spinner"
+      ]
     },
     {
       "tags": [
