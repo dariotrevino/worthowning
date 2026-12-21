@@ -119,6 +119,7 @@ h1 em{font-style:italic}
   background:none;border:0;cursor:pointer;white-space:nowrap;
   font:500 .9rem/1 var(--font-body);color:var(--muted);
 }
+@media (max-width:560px){.tab{padding:0 11px}}
 .tab:hover{color:var(--ink)}
 .tab[aria-pressed="true"]{background:var(--tile);color:var(--ink)}
 .sep{flex:none;width:1px;height:14px;margin:0 8px;background:var(--line)}
@@ -126,9 +127,6 @@ h1 em{font-style:italic}
 .fineprint a{text-underline-offset:3px}
 .subrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 20px;margin:12px 0 clamp(20px,3vw,28px)}
 .subrow .fineprint{margin:0;flex:1 1 300px}
-.sort{flex:none;display:flex;align-items:center;gap:8px;margin:8px 0 8px 14px;font-size:.8rem;color:var(--muted)}
-.sort select{font:inherit;color:var(--ink);background:var(--tile);border:0;border-radius:999px;padding:7px 12px;cursor:pointer}
-.sort select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
 /* Grid of picks */
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -155,16 +153,12 @@ h1 em{font-style:italic}
 }
 .info{margin-top:auto;padding:4px 16px 16px}
 .meta{font-size:.8rem;color:var(--muted)}
-.row{display:flex;align-items:baseline;justify-content:space-between;gap:2px 14px;margin-top:2px}
-.name{min-width:0;font:500 .92rem/1.35 var(--font-body)}
+.name{min-width:0;margin-top:2px;font:500 .92rem/1.35 var(--font-body)}
 .nb{white-space:nowrap}
-.price{flex:none;font-size:.92rem;font-variant-numeric:tabular-nums}
 @media (max-width:560px){
   .card{border-radius:12px}
   .out{top:8px;right:8px;width:28px;height:28px}
   .info{padding:2px 12px 12px}
-  .row{flex-direction:column}
-  .price{color:var(--muted)}
 }
 @media (hover:hover){
   .card:hover .out{background:var(--ink);color:var(--paper)}
@@ -214,8 +208,6 @@ h2{
   background:var(--ink);color:var(--paper);text-decoration:none;font:500 .95rem/1 var(--font-body);
 }
 .btn:hover{background:var(--accent)}
-.buy .price{font-size:1.05rem}
-.buy .when{display:block;font-size:.75rem;color:var(--muted)}
 .pick .fineprint{padding:0;margin:16px 0 0}
 .more{margin-top:clamp(64px,9vw,120px);padding-top:clamp(32px,5vw,56px);border-top:1px solid var(--line)}
 .more h2{margin-bottom:clamp(20px,3vw,32px)}
@@ -241,15 +233,15 @@ h2{
       <h1>Classic Legendary Camp Mug</h1>
       <p class="chips"><a href="/#forever">Buy it forever</a><a href="/#stainless">Stainless steel</a></p>
       <div class="why"><p>A 12 oz camp mug in double wall vacuum insulated 18/8 stainless steel, with a press fit Tritan lid. It keeps coffee hot for about an hour and a half and drinks iced for about 15 hours.</p><p>It fits under most single cup coffee makers and handles campfires, tailgates and desks equally well. Like everything Stanley makes, it&#x27;s covered by the Built for Life lifetime warranty.</p></div>
-      <div class="buy"><a class="btn" href="https://www.amazon.com/dp/B08BCR9JRK?tag=dario0fa-20" rel="sponsored nofollow noopener">View at Amazon<svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2 8 8 2M3.2 2H8v4.8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a><p class="price">$25.28<span class="when">when checked in November 2026</span></p></div><p class="fineprint">I may earn a commission if you buy through this link, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
+      <div class="buy"><a class="btn" href="https://www.amazon.com/dp/B08BCR9JRK?tag=dario0fa-20" rel="sponsored nofollow noopener">View at Amazon<svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2 8 8 2M3.2 2H8v4.8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a></div><p class="fineprint">I may earn a commission if you buy through this link, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
     </div>
   </article>
 
-  <section class="more" aria-labelledby="more-h"><h2 id="more-h">More in Carry</h2><ul class="grid"><li><a class="card" href="/picks/snow-peak-ti-single-600-cup/"><div class="art photo" aria-hidden="true"><img src="/images/snow-peak-ti-single.webp" alt="Snow Peak Ti-Single 600 Cup" width="900" height="761" loading="lazy" decoding="async"></div><div class="info"><p class="meta">Snow Peak · Carry</p><div class="row"><h3 class="name"><span class="nb">Ti-Single</span> 600 Cup</h3><p class="price">$29.95</p></div></div></a></li><li><a class="card" href="/picks/zippo-brushed-chrome-lighter/"><div class="art photo" aria-hidden="true"><img src="/images/zippo-brushed-chrome.webp" alt="Zippo Brushed Chrome Lighter" width="675" height="900" loading="lazy" decoding="async"></div><div class="info"><p class="meta">Zippo · Carry</p><div class="row"><h3 class="name">Brushed Chrome Lighter</h3><p class="price">$20.95</p></div></div></a></li><li><a class="card" href="/picks/stanley-textured-everyday-tumbler-20-oz/"><div class="art photo" aria-hidden="true"><img src="/images/stanley-textured-tumbler.webp" alt="Stanley Textured Everyday Tumbler, 20 oz" width="428" height="900" loading="lazy" decoding="async"></div><div class="info"><p class="meta">Stanley · Carry</p><div class="row"><h3 class="name">Textured Everyday Tumbler, 20 oz</h3><p class="price">$26.25</p></div></div></a></li><li><a class="card" href="/picks/stanley-quick-flip-go-bottle-36-oz/"><div class="art photo" aria-hidden="true"><img src="/images/stanley-quick-flip-go.webp" alt="Stanley Quick Flip GO Bottle, 36 oz" width="266" height="900" loading="lazy" decoding="async"></div><div class="info"><p class="meta">Stanley · Carry</p><div class="row"><h3 class="name">Quick Flip GO Bottle, 36 oz</h3><p class="price">$21</p></div></div></a></li></ul></section>
+  <section class="more" aria-labelledby="more-h"><h2 id="more-h">More in Carry</h2><ul class="grid"><li><a class="card" href="/picks/snow-peak-ti-single-450-cup/"><div class="art photo" aria-hidden="true"><img src="/images/snow-peak-ti-single.webp" alt="Snow Peak Ti-Single 450 Cup" width="900" height="761" loading="lazy" decoding="async"></div><div class="info"><p class="meta">Snow Peak · Carry</p><h3 class="name"><span class="nb">Ti-Single</span> 450 Cup</h3></div></a></li><li><a class="card" href="/picks/zippo-brushed-chrome-lighter/"><div class="art photo" aria-hidden="true"><img src="/images/zippo-brushed-chrome.webp" alt="Zippo Brushed Chrome Lighter" width="675" height="900" loading="lazy" decoding="async"></div><div class="info"><p class="meta">Zippo · Carry</p><h3 class="name">Brushed Chrome Lighter</h3></div></a></li><li><a class="card" href="/picks/stanley-textured-everyday-tumbler-20-oz/"><div class="art photo" aria-hidden="true"><img src="/images/stanley-textured-tumbler.webp" alt="Stanley Textured Everyday Tumbler, 20 oz" width="428" height="900" loading="lazy" decoding="async"></div><div class="info"><p class="meta">Stanley · Carry</p><h3 class="name">Textured Everyday Tumbler, 20 oz</h3></div></a></li><li><a class="card" href="/picks/stanley-quick-flip-go-bottle-36-oz/"><div class="art photo" aria-hidden="true"><img src="/images/stanley-quick-flip-go.webp" alt="Stanley Quick Flip GO Bottle, 36 oz" width="266" height="900" loading="lazy" decoding="async"></div><div class="info"><p class="meta">Stanley · Carry</p><h3 class="name">Quick Flip GO Bottle, 36 oz</h3></div></a></li></ul></section>
 </main>
 
 <footer class="wrap foot">
-  <p class="notice">Some links are affiliate links, so I may earn a commission if you buy through them. As an Amazon Associate I earn from qualifying purchases. Prices were entered by hand in November 2026 and may have changed. I back what I share, and only include products I use, trust or see real value in. This site uses Google Analytics to count visits.</p>
+  <p class="notice">Some links are affiliate links, so I may earn a commission if you buy through them. As an Amazon Associate I earn from qualifying purchases. I back what I share, and only include products I use, trust or see real value in. This site uses Google Analytics to count visits.</p>
   <div class="foot-row"><a class="wordmark" href="/"><img class="mark" src="/logo-mark.webp" width="32" height="32" alt="">Worth Owning</a><span>© 2026 · worthowning.net</span></div>
 </footer>
 </body>

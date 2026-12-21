@@ -119,6 +119,7 @@ h1 em{font-style:italic}
   background:none;border:0;cursor:pointer;white-space:nowrap;
   font:500 .9rem/1 var(--font-body);color:var(--muted);
 }
+@media (max-width:560px){.tab{padding:0 11px}}
 .tab:hover{color:var(--ink)}
 .tab[aria-pressed="true"]{background:var(--tile);color:var(--ink)}
 .sep{flex:none;width:1px;height:14px;margin:0 8px;background:var(--line)}
@@ -126,9 +127,6 @@ h1 em{font-style:italic}
 .fineprint a{text-underline-offset:3px}
 .subrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 20px;margin:12px 0 clamp(20px,3vw,28px)}
 .subrow .fineprint{margin:0;flex:1 1 300px}
-.sort{flex:none;display:flex;align-items:center;gap:8px;margin:8px 0 8px 14px;font-size:.8rem;color:var(--muted)}
-.sort select{font:inherit;color:var(--ink);background:var(--tile);border:0;border-radius:999px;padding:7px 12px;cursor:pointer}
-.sort select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
 /* Grid of picks */
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -155,16 +153,12 @@ h1 em{font-style:italic}
 }
 .info{margin-top:auto;padding:4px 16px 16px}
 .meta{font-size:.8rem;color:var(--muted)}
-.row{display:flex;align-items:baseline;justify-content:space-between;gap:2px 14px;margin-top:2px}
-.name{min-width:0;font:500 .92rem/1.35 var(--font-body)}
+.name{min-width:0;margin-top:2px;font:500 .92rem/1.35 var(--font-body)}
 .nb{white-space:nowrap}
-.price{flex:none;font-size:.92rem;font-variant-numeric:tabular-nums}
 @media (max-width:560px){
   .card{border-radius:12px}
   .out{top:8px;right:8px;width:28px;height:28px}
   .info{padding:2px 12px 12px}
-  .row{flex-direction:column}
-  .price{color:var(--muted)}
 }
 @media (hover:hover){
   .card:hover .out{background:var(--ink);color:var(--paper)}
@@ -214,8 +208,6 @@ h2{
   background:var(--ink);color:var(--paper);text-decoration:none;font:500 .95rem/1 var(--font-body);
 }
 .btn:hover{background:var(--accent)}
-.buy .price{font-size:1.05rem}
-.buy .when{display:block;font-size:.75rem;color:var(--muted)}
 .pick .fineprint{padding:0;margin:16px 0 0}
 .more{margin-top:clamp(64px,9vw,120px);padding-top:clamp(32px,5vw,56px);border-top:1px solid var(--line)}
 .more h2{margin-bottom:clamp(20px,3vw,32px)}
@@ -241,15 +233,15 @@ h2{
       <h1>Auburn <span class="nb">Zip-Front</span> Golf Jacket</h1>
       
       <div class="why"><p>A lightweight zip front jacket from London Fog, a brand making outerwear since 1923. Water resistant microfiber shell, mesh lining, a plaid lined collar, snap cuffs, and a swing back for freedom of movement.</p><p>Two double entry pockets outside plus interior pockets for a wallet or passport. It&#x27;s machine washable and goes from errands to travel to the course without looking out of place.</p></div>
-      <div class="buy"><a class="btn" href="https://www.amazon.com/dp/B003DTLU8Q?tag=dario0fa-20" rel="sponsored nofollow noopener">View at Amazon<svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2 8 8 2M3.2 2H8v4.8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a><p class="price">$42.99<span class="when">when checked in November 2026</span></p></div><p class="fineprint">I may earn a commission if you buy through this link, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
+      <div class="buy"><a class="btn" href="https://www.amazon.com/dp/B003DTLU8Q?tag=dario0fa-20" rel="sponsored nofollow noopener">View at Amazon<svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2 8 8 2M3.2 2H8v4.8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a></div><p class="fineprint">I may earn a commission if you buy through this link, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
     </div>
   </article>
 
-  <section class="more" aria-labelledby="more-h"><h2 id="more-h">More in Wear</h2><ul class="grid"><li><a class="card" href="/picks/g-shock-g-steel-gbm2100a-1a2/"><div class="art photo" aria-hidden="true"><img src="/images/g-shock-gbm2100a.webp" alt="G-Shock G-Steel GBM2100A-1A2" width="590" height="900" loading="lazy" decoding="async"></div><div class="info"><p class="meta">G-Shock · Wear</p><div class="row"><h3 class="name"><span class="nb">G-Steel</span> <span class="nb">GBM2100A-1A2</span></h3><p class="price">$234.95</p></div></div></a></li><li><a class="card" href="/picks/tissot-prx-powermatic-80/"><div class="art photo" aria-hidden="true"><img src="/images/tissot-prx-automatic.webp" alt="Tissot PRX Powermatic 80" width="551" height="900" loading="lazy" decoding="async"></div><div class="info"><p class="meta">Tissot · Wear</p><div class="row"><h3 class="name">PRX Powermatic 80</h3><p class="price">$850</p></div></div></a></li><li><a class="card" href="/picks/on-mens-cloud-6-sneakers/"><div class="art photo" aria-hidden="true"><img src="/images/on-cloud-6.webp" alt="On Men&#x27;s Cloud 6 Sneakers" width="900" height="386" loading="lazy" decoding="async"></div><div class="info"><p class="meta">On · Wear</p><div class="row"><h3 class="name">Men&#x27;s Cloud 6 Sneakers</h3></div></div></a></li><li><a class="card" href="/picks/darn-tough-run-no-show-tab-socks-ultra-lightweight/"><div class="art photo" aria-hidden="true"><img src="/images/darn-tough-run-no-show.webp" alt="Darn Tough Run No Show Tab Socks, Ultra-Lightweight" width="679" height="403" loading="lazy" decoding="async"></div><div class="info"><p class="meta">Darn Tough · Wear</p><div class="row"><h3 class="name">Run No Show Tab Socks, <span class="nb">Ultra-Lightweight</span></h3><p class="price">$19.95</p></div></div></a></li></ul></section>
+  <section class="more" aria-labelledby="more-h"><h2 id="more-h">More in Wear</h2><ul class="grid"><li><a class="card" href="/picks/g-shock-g-steel-gbm2100a-1a2/"><div class="art photo" aria-hidden="true"><img src="/images/g-shock-gbm2100a.webp" alt="G-Shock G-Steel GBM2100A-1A2" width="590" height="900" loading="lazy" decoding="async"></div><div class="info"><p class="meta">G-Shock · Wear</p><h3 class="name"><span class="nb">G-Steel</span> <span class="nb">GBM2100A-1A2</span></h3></div></a></li><li><a class="card" href="/picks/tissot-prx-powermatic-80/"><div class="art photo" aria-hidden="true"><img src="/images/tissot-prx-automatic.webp" alt="Tissot PRX Powermatic 80" width="551" height="900" loading="lazy" decoding="async"></div><div class="info"><p class="meta">Tissot · Wear</p><h3 class="name">PRX Powermatic 80</h3></div></a></li><li><a class="card" href="/picks/on-mens-cloud-6-sneakers/"><div class="art photo" aria-hidden="true"><img src="/images/on-cloud-6.webp" alt="On Men&#x27;s Cloud 6 Sneakers" width="900" height="386" loading="lazy" decoding="async"></div><div class="info"><p class="meta">On · Wear</p><h3 class="name">Men&#x27;s Cloud 6 Sneakers</h3></div></a></li><li><a class="card" href="/picks/darn-tough-run-no-show-tab-socks-ultra-lightweight/"><div class="art photo" aria-hidden="true"><img src="/images/darn-tough-run-no-show.webp" alt="Darn Tough Run No Show Tab Socks, Ultra-Lightweight" width="679" height="403" loading="lazy" decoding="async"></div><div class="info"><p class="meta">Darn Tough · Wear</p><h3 class="name">Run No Show Tab Socks, <span class="nb">Ultra-Lightweight</span></h3></div></a></li></ul></section>
 </main>
 
 <footer class="wrap foot">
-  <p class="notice">Some links are affiliate links, so I may earn a commission if you buy through them. As an Amazon Associate I earn from qualifying purchases. Prices were entered by hand in November 2026 and may have changed. I back what I share, and only include products I use, trust or see real value in. This site uses Google Analytics to count visits.</p>
+  <p class="notice">Some links are affiliate links, so I may earn a commission if you buy through them. As an Amazon Associate I earn from qualifying purchases. I back what I share, and only include products I use, trust or see real value in. This site uses Google Analytics to count visits.</p>
   <div class="foot-row"><a class="wordmark" href="/"><img class="mark" src="/logo-mark.webp" width="32" height="32" alt="">Worth Owning</a><span>© 2026 · worthowning.net</span></div>
 </footer>
 </body>

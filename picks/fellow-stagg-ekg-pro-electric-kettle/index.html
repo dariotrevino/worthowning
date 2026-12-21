@@ -119,6 +119,7 @@ h1 em{font-style:italic}
   background:none;border:0;cursor:pointer;white-space:nowrap;
   font:500 .9rem/1 var(--font-body);color:var(--muted);
 }
+@media (max-width:560px){.tab{padding:0 11px}}
 .tab:hover{color:var(--ink)}
 .tab[aria-pressed="true"]{background:var(--tile);color:var(--ink)}
 .sep{flex:none;width:1px;height:14px;margin:0 8px;background:var(--line)}
@@ -126,9 +127,6 @@ h1 em{font-style:italic}
 .fineprint a{text-underline-offset:3px}
 .subrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 20px;margin:12px 0 clamp(20px,3vw,28px)}
 .subrow .fineprint{margin:0;flex:1 1 300px}
-.sort{flex:none;display:flex;align-items:center;gap:8px;margin:8px 0 8px 14px;font-size:.8rem;color:var(--muted)}
-.sort select{font:inherit;color:var(--ink);background:var(--tile);border:0;border-radius:999px;padding:7px 12px;cursor:pointer}
-.sort select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
 /* Grid of picks */
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -155,16 +153,12 @@ h1 em{font-style:italic}
 }
 .info{margin-top:auto;padding:4px 16px 16px}
 .meta{font-size:.8rem;color:var(--muted)}
-.row{display:flex;align-items:baseline;justify-content:space-between;gap:2px 14px;margin-top:2px}
-.name{min-width:0;font:500 .92rem/1.35 var(--font-body)}
+.name{min-width:0;margin-top:2px;font:500 .92rem/1.35 var(--font-body)}
 .nb{white-space:nowrap}
-.price{flex:none;font-size:.92rem;font-variant-numeric:tabular-nums}
 @media (max-width:560px){
   .card{border-radius:12px}
   .out{top:8px;right:8px;width:28px;height:28px}
   .info{padding:2px 12px 12px}
-  .row{flex-direction:column}
-  .price{color:var(--muted)}
 }
 @media (hover:hover){
   .card:hover .out{background:var(--ink);color:var(--paper)}
@@ -214,8 +208,6 @@ h2{
   background:var(--ink);color:var(--paper);text-decoration:none;font:500 .95rem/1 var(--font-body);
 }
 .btn:hover{background:var(--accent)}
-.buy .price{font-size:1.05rem}
-.buy .when{display:block;font-size:.75rem;color:var(--muted)}
 .pick .fineprint{padding:0;margin:16px 0 0}
 .more{margin-top:clamp(64px,9vw,120px);padding-top:clamp(32px,5vw,56px);border-top:1px solid var(--line)}
 .more h2{margin-bottom:clamp(20px,3vw,32px)}
@@ -241,15 +233,15 @@ h2{
       <h1>Stagg EKG Pro Electric Kettle</h1>
       <p class="chips"><a href="/#stainless">Stainless steel</a></p>
       <div class="why"><p>An electric gooseneck kettle built for pour over. PID control holds the water to the exact degree you set, anywhere from 135°F to 212°F, and the spout pours slow and steady enough to control every bloom.</p><p>The 304 stainless steel body, counterweighted handle and built in brew timer make it as good on the counter as it is to use. It gets firmware updates over Wi-Fi, and Fellow gives a 2 year warranty, or 3 years if you register it.</p></div>
-      <div class="buy"><a class="btn" href="https://www.amazon.com/dp/B0BF7HJ8MX?tag=dario0fa-20" rel="sponsored nofollow noopener">View at Amazon<svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2 8 8 2M3.2 2H8v4.8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a><p class="price">$199.95<span class="when">when checked in November 2026</span></p></div><p class="fineprint">I may earn a commission if you buy through this link, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
+      <div class="buy"><a class="btn" href="https://www.amazon.com/dp/B0BF7HJ8MX?tag=dario0fa-20" rel="sponsored nofollow noopener">View at Amazon<svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2 8 8 2M3.2 2H8v4.8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a></div><p class="fineprint">I may earn a commission if you buy through this link, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
     </div>
   </article>
 
-  <section class="more" aria-labelledby="more-h"><h2 id="more-h">More in Coffee</h2><ul class="grid"><li><a class="card" href="/picks/joyjolt-savor-double-wall-glasses/"><div class="art photo" aria-hidden="true"><img src="/images/joyjolt-savor-glasses.webp" alt="JoyJolt Savor Double Wall Glasses" width="900" height="631" loading="lazy" decoding="async"></div><div class="info"><p class="meta">JoyJolt · Coffee</p><div class="row"><h3 class="name">Savor Double Wall Glasses</h3><p class="price">$20.95</p></div></div></a></li><li><a class="card" href="/picks/ninja-luxe-cafe-premier-es601/"><div class="art photo" aria-hidden="true"><img src="/images/ninja-luxe-cafe.webp" alt="Ninja Luxe Café Premier ES601" width="900" height="661" loading="lazy" decoding="async"></div><div class="info"><p class="meta">Ninja · Coffee</p><div class="row"><h3 class="name">Luxe Café Premier ES601</h3><p class="price">$599</p></div></div></a></li><li><a class="card" href="/picks/kalita-wave-185-stainless-dripper/"><div class="art photo" aria-hidden="true"><img src="/images/kalita-wave-185.webp" alt="Kalita Wave 185 Stainless Dripper" width="900" height="569" loading="lazy" decoding="async"></div><div class="info"><p class="meta">Kalita · Coffee</p><div class="row"><h3 class="name">Wave 185 Stainless Dripper</h3><p class="price">$39</p></div></div></a></li><li><a class="card" href="/picks/green-bell-takumi-no-waza-nail-clipper-g-1205/"><div class="art photo" aria-hidden="true"><img src="/images/green-bell-g-1205.webp" alt="Green Bell Takumi no Waza Nail Clipper G-1205" width="206" height="900" loading="lazy" decoding="async"></div><div class="info"><p class="meta">Green Bell · Grooming</p><div class="row"><h3 class="name">Takumi no Waza Nail Clipper <span class="nb">G-1205</span></h3><p class="price">$17</p></div></div></a></li></ul></section>
+  <section class="more" aria-labelledby="more-h"><h2 id="more-h">More in Coffee</h2><ul class="grid"><li><a class="card" href="/picks/joyjolt-savor-double-wall-glasses/"><div class="art photo" aria-hidden="true"><img src="/images/joyjolt-savor-glasses.webp" alt="JoyJolt Savor Double Wall Glasses" width="900" height="631" loading="lazy" decoding="async"></div><div class="info"><p class="meta">JoyJolt · Coffee</p><h3 class="name">Savor Double Wall Glasses</h3></div></a></li><li><a class="card" href="/picks/ninja-luxe-cafe-premier-es601/"><div class="art photo" aria-hidden="true"><img src="/images/ninja-luxe-cafe.webp" alt="Ninja Luxe Café Premier ES601" width="900" height="661" loading="lazy" decoding="async"></div><div class="info"><p class="meta">Ninja · Coffee</p><h3 class="name">Luxe Café Premier ES601</h3></div></a></li><li><a class="card" href="/picks/kalita-wave-185-stainless-dripper/"><div class="art photo" aria-hidden="true"><img src="/images/kalita-wave-185.webp" alt="Kalita Wave 185 Stainless Dripper" width="900" height="569" loading="lazy" decoding="async"></div><div class="info"><p class="meta">Kalita · Coffee</p><h3 class="name">Wave 185 Stainless Dripper</h3></div></a></li><li><a class="card" href="/picks/green-bell-takumi-no-waza-nail-clipper-g-1205/"><div class="art photo" aria-hidden="true"><img src="/images/green-bell-g-1205.webp" alt="Green Bell Takumi no Waza Nail Clipper G-1205" width="206" height="900" loading="lazy" decoding="async"></div><div class="info"><p class="meta">Green Bell · Grooming</p><h3 class="name">Takumi no Waza Nail Clipper <span class="nb">G-1205</span></h3></div></a></li></ul></section>
 </main>
 
 <footer class="wrap foot">
-  <p class="notice">Some links are affiliate links, so I may earn a commission if you buy through them. As an Amazon Associate I earn from qualifying purchases. Prices were entered by hand in November 2026 and may have changed. I back what I share, and only include products I use, trust or see real value in. This site uses Google Analytics to count visits.</p>
+  <p class="notice">Some links are affiliate links, so I may earn a commission if you buy through them. As an Amazon Associate I earn from qualifying purchases. I back what I share, and only include products I use, trust or see real value in. This site uses Google Analytics to count visits.</p>
   <div class="foot-row"><a class="wordmark" href="/"><img class="mark" src="/logo-mark.webp" width="32" height="32" alt="">Worth Owning</a><span>© 2026 · worthowning.net</span></div>
 </footer>
 </body>

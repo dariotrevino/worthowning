@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Worth Owning · Buy it for life gear, Japanese tools and stainless steel</title>
-<meta name="description" content="A short, personal list of buy it for life products: Japanese tools, stainless steel kitchen and coffee gear, and everyday carry built to last. Every pick is owned and tested.">
+<meta name="description" content="A short, personal list of buy it for life products: Japanese tools, stainless steel kitchen and coffee gear, and everyday carry built to last. Most I own, the rest I'd recommend to a friend.">
 <link rel="canonical" href="https://worthowning.net/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#F2F3F1">
@@ -52,11 +52,6 @@
     </div>
     <div class="subrow">
       <p class="fineprint">I may earn a commission when you buy through these links.</p>
-      <label class="sort">Sort <select id="sort">
-        <option value="featured">Featured</option>
-        <option value="asc">Price, low to high</option>
-        <option value="desc">Price, high to low</option>
-      </select></label>
     </div>
     <p class="sr-only" id="status" aria-live="polite"></p>
     <ul class="grid" id="grid">{{GRID}}</ul>
@@ -106,21 +101,6 @@
       try { if (location.hash !== "#" + f) location.hash = f; } catch (e) {}
       show(f);
     });
-  });
-  var grid = document.getElementById("grid"), sort = document.getElementById("sort");
-  var original = Array.prototype.slice.call(items);
-  sort.addEventListener("change", function () {
-    var list = original.slice(), dir = sort.value;
-    if (dir !== "featured") {
-      list.sort(function (a, b) {
-        var pa = parseFloat(a.getAttribute("data-price")), pb = parseFloat(b.getAttribute("data-price"));
-        if (isNaN(pa) && isNaN(pb)) return 0;
-        if (isNaN(pa)) return 1;      /* unpriced picks always go last */
-        if (isNaN(pb)) return -1;
-        return dir === "asc" ? pa - pb : pb - pa;
-      });
-    }
-    list.forEach(function (li) { grid.appendChild(li); });
   });
   window.addEventListener("hashchange", fromHash);
   fromHash();

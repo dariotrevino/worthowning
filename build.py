@@ -5,12 +5,18 @@ Edit products.json to add, remove or change picks, then run this again.
 
 Writes:
   index.html                 home page with the grid
-  picks/<slug>/index.html    one page per pick
+  picks/<slug>/index.html    one page per pick (plus a redirect for each "old_slugs" entry)
   sitemap.xml, robots.txt
 
 Each pick's "why" is a list of paragraphs in your own words. A pick with no
 "why" yet still gets a page, but it is marked noindex and left out of the
 sitemap until you write it, so Google never sees a page with no text on it.
+
+There are no prices on purpose. Amazon only lets affiliates show prices that come
+from its own API, so do not type them in by hand.
+
+Optional per pick: "old_slugs" (list of past slugs to redirect here) and "button"
+(replaces the "View at <store>" text).
 """
 import datetime, html, json, os, re, shutil
 
@@ -21,7 +27,6 @@ CSS = open("src/style.css", encoding="utf-8").read()
 HOME = open("src/page.html", encoding="utf-8").read()
 PRODUCT = open("src/product.html", encoding="utf-8").read()
 TAG = data.get("amazon_tag", "")
-CHECKED = data.get("prices_checked", "")
 cats = {c["id"]: c["label"] for c in data["categories"]}
 tags = {t["id"]: t["label"] for t in data["tags"]}
 e = html.escape
@@ -40,11 +45,6 @@ def store_link(p):
         url += ("&" if "?" in url else "?") + "tag=" + TAG
         paid = True
     return url, ("sponsored nofollow noopener" if paid else "noopener"), paid
-
-def money(p):
-    v = p["price"]
-    s = "${:,.0f}".format(v) if float(v).is_integer() else "${:,.2f}".format(v)
-    return ("from " if p.get("from") else "") + s
 
 def name_html(text):
     # Keeps model numbers such as G-1205 from splitting across lines.
@@ -101,10 +101,9 @@ def analytics():
 
 def card(p, lazy):
     meta = e(p["brand"]) + (" · " + e(cats[p["cat"]]) if p.get("cat") else "")
-    price = '<p class="price">%s</p>' % money(p) if p.get("price") is not None else ""
     return ('<a class="card" href="%s">%s<div class="info"><p class="meta">%s</p>'
-            '<div class="row"><h3 class="name">%s</h3>%s</div></div></a>') % (
-        page_url(p), art(p, lazy=lazy), meta, name_html(p["name"]), price)
+            '<h3 class="name">%s</h3></div></a>') % (
+        page_url(p), art(p, lazy=lazy), meta, name_html(p["name"]))
 
 
 # ---------- checks ----------
@@ -119,6 +118,11 @@ for p in products:
     if p["slug"] in seen:
         raise SystemExit("Duplicate slug %r" % p["slug"])
     seen.add(p["slug"])
+for p in products:
+    for old in p.get("old_slugs", []):
+        if old in seen or not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", old):
+            raise SystemExit("Bad or reused old slug %r" % old)
+        seen.add(old)
 live = [p for p in products if not p.get("pending")]
 
 
@@ -128,16 +132,15 @@ def tab(fid, label, on=False):
     return '<button class="tab" type="button" data-filter="%s" aria-pressed="%s">%s</button>' % (
         fid, "true" if on else "false", e(label))
 
-tabs = [tab("all", "All", True), tab("yours", "Your picks")]
+tabs = [tab("all", "All", True), tab("yours", "Ones I own")]
 tabs += [tab(t["id"], t["label"]) for t in data["tags"]]
 tabs.append('<span class="sep" aria-hidden="true"></span>')
 tabs += [tab(c["id"], c["label"]) for c in data["categories"]]
 
 items = []
 for i, p in enumerate(live):
-    items.append('<li data-cat="%s" data-tags="%s" data-price="%s"%s>%s</li>' % (
+    items.append('<li data-cat="%s" data-tags="%s"%s>%s</li>' % (
         e(p.get("cat") or ""), e(" ".join(p.get("tags", []))),
-        "" if p.get("price") is None else p["price"],
         " data-yours" if p.get("yours") else "", card(p, lazy=i >= 6)))
 
 home_schema = {
@@ -161,13 +164,11 @@ home_schema = {
 FOOTER = (
     '<footer class="wrap foot">\n'
     '  <p class="notice">Some links are affiliate links, so I may earn a commission if you buy through them.%s '
-    'Prices were entered by hand in %s and may have changed. '
     'I back what I share, and only include products I use, trust or see real value in.%s</p>\n'
     '  <div class="foot-row"><a class="wordmark" href="/"><img class="mark" src="/logo-mark.webp" width="32" height="32" alt="">Worth Owning</a>'
     '<span>© 2026 · worthowning.net</span></div>\n'
     '</footer>') % (
     " As an Amazon Associate I earn from qualifying purchases." if TAG else "",
-    e(CHECKED),
     " This site uses Google Analytics to count visits." if data.get("ga_id") else "")
 
 home = HOME
@@ -220,14 +221,10 @@ for p in live:
 
     buy = ""
     if url:
-        price = ""
-        if p.get("price") is not None:
-            price = '<p class="price">%s<span class="when">when checked in %s</span></p>' % (
-                money(p), e(CHECKED))
-        buy = ('<div class="buy"><a class="btn" href="%s" rel="%s">View at %s'
+        buy = ('<div class="buy"><a class="btn" href="%s" rel="%s">%s'
                '<svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2 8 8 2M3.2 2H8v4.8" '
-               'fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>%s</div>') % (
-            e(url), rel, e(p["store"]), price)
+               'fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a></div>') % (
+            e(url), rel, e(p.get("button") or "View at " + p["store"]))
         note = []
         if paid:
             note.append("I may earn a commission if you buy through this link, at no extra cost to you.")
@@ -281,6 +278,18 @@ for p in live:
         out = out.replace(k, v)
     os.makedirs("picks/" + p["slug"], exist_ok=True)
     open("picks/%s/index.html" % p["slug"], "w", encoding="utf-8").write(out)
+
+
+# ---------- redirects for renamed picks ----------
+
+for p in live:
+    for old in p.get("old_slugs", []):
+        to = SITE.rstrip("/") + page_url(p)
+        os.makedirs("picks/" + old, exist_ok=True)
+        open("picks/%s/index.html" % old, "w", encoding="utf-8").write(
+            '<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><title>Moved</title>'
+            '<link rel="canonical" href="%s"><meta http-equiv="refresh" content="0; url=%s"></head>'
+            '<body><p>This pick moved to <a href="%s">a new page</a>.</p></body></html>\n' % (to, page_url(p), page_url(p)))
 
 
 # ---------- sitemap and robots ----------
