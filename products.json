@@ -654,6 +654,91 @@
       "image": "images/greens-steel-pint-cups.webp"
     },
     {
+      "brand": "Kai",
+      "name": "Seki Magoroku Kitchen Shears",
+      "slug": "kai-seki-magoroku-kitchen-shears",
+      "cat": "kitchen",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B079ZK83RB",
+      "tags": [
+        "forever",
+        "japan",
+        "stainless"
+      ],
+      "why": [
+        "All stainless kitchen shears from Kai, forged and made in Japan. There are no plastic grips to crack or trap food, and one blade is finely serrated so it doesn't slip on what you're cutting.",
+        "The two halves come apart, so you can wash and dry the pivot, the spot most shears never get clean. They're 8.2 inches long and weigh 5.6 ounces."
+      ],
+      "image": "images/kai-seki-magoroku-shears.webp",
+      "pending": true
+    },
+    {
+      "brand": "Microplane",
+      "name": "Premium Classic Zester",
+      "slug": "microplane-premium-classic-zester",
+      "cat": "kitchen",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B00151WA06",
+      "tags": [
+        "stainless"
+      ],
+      "why": [
+        "A long, narrow zester with a photo etched stainless steel blade made in the USA. It takes the colored rind off a lemon and leaves the bitter white pith behind.",
+        "It does just as well with parmesan, garlic, ginger and nutmeg. Rinse it right after use, or put it in the dishwasher."
+      ],
+      "image": "images/microplane-classic-zester.webp",
+      "pending": true
+    },
+    {
+      "brand": "Peugeot",
+      "name": "Paris u'Select Pepper Mill, 9 inch",
+      "slug": "peugeot-paris-uselect-pepper-mill-9-inch",
+      "cat": "kitchen",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B000RADVJ0",
+      "tags": [
+        "forever"
+      ],
+      "why": [
+        "A beech wood pepper mill made in France by Peugeot, which has been making mills since 1840. A ring at the base sets one of six grinds, from extra fine to very coarse, and it stays where you put it.",
+        "The steel mechanism cracks each peppercorn before grinding it, so you get an even grind instead of dust. Peugeot covers that mechanism for life and the wooden body for five years."
+      ],
+      "image": "images/peugeot-paris-pepper-mill.webp",
+      "pending": true
+    },
+    {
+      "brand": "John Boos",
+      "name": "R-Board Maple Cutting Board, 20 x 15",
+      "slug": "john-boos-maple-cutting-board-20-x-15",
+      "cat": "kitchen",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0000CFV4K",
+      "tags": [
+        "forever"
+      ],
+      "why": [
+        "A solid maple cutting board, 20 by 15 inches and 1.5 inches thick, made in the USA by John Boos. It's reversible, with recessed finger grips that make it easier to lift and flip.",
+        "Edge grain maple is easy on a good knife, and a worn board can be sanded and oiled back to life. Wash it by hand and oil it now and then."
+      ],
+      "image": "images/john-boos-maple-board.webp",
+      "pending": true
+    },
+    {
+      "brand": "Zojirushi",
+      "name": "Neuro Fuzzy Rice Cooker NS-ZCC10, 5.5 Cup",
+      "slug": "zojirushi-neuro-fuzzy-rice-cooker-ns-zcc10",
+      "cat": "kitchen",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B00007J5U7",
+      "tags": [],
+      "why": [
+        "A 5.5 cup rice cooker from Zojirushi, the Japanese brand. It adjusts the heat and timing as it cooks, with settings for white, sushi, brown, mixed, sweet and porridge.",
+        "Set the timer at night and wake up to hot rice, and it keeps the rest warm. The nonstick pot is the part that wears, so use the included spoon and skip metal utensils."
+      ],
+      "image": "images/zojirushi-neuro-fuzzy.webp",
+      "pending": true
+    },
+    {
       "brand": "Kiehl's",
       "name": "Ultra Facial Cream with 4.5% Squalane",
       "cat": "grooming",
