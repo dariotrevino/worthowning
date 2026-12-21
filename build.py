@@ -132,16 +132,16 @@ def tab(fid, label, on=False):
     return '<button class="tab" type="button" data-filter="%s" aria-pressed="%s">%s</button>' % (
         fid, "true" if on else "false", e(label))
 
-tabs = [tab("all", "All", True), tab("yours", "Ones I own")]
+tabs = [tab("all", "All", True)]
 tabs += [tab(t["id"], t["label"]) for t in data["tags"]]
 tabs.append('<span class="sep" aria-hidden="true"></span>')
 tabs += [tab(c["id"], c["label"]) for c in data["categories"]]
 
 items = []
 for i, p in enumerate(live):
-    items.append('<li data-cat="%s" data-tags="%s"%s>%s</li>' % (
+    items.append('<li data-cat="%s" data-tags="%s">%s</li>' % (
         e(p.get("cat") or ""), e(" ".join(p.get("tags", []))),
-        " data-yours" if p.get("yours") else "", card(p, lazy=i >= 6)))
+        card(p, lazy=i >= 6)))
 
 home_schema = {
     "@context": "https://schema.org",
@@ -164,7 +164,7 @@ home_schema = {
 FOOTER = (
     '<footer class="wrap foot">\n'
     '  <p class="notice">Some links are affiliate links, so I may earn a commission if you buy through them.%s '
-    'I back what I share, and only include products I use, trust or see real value in.%s</p>\n'
+    'Picks are chosen for quality, based on reviews, materials and the maker\'s track record.%s</p>\n'
     '  <div class="foot-row"><a class="wordmark" href="/"><img class="mark" src="/logo-mark.webp" width="32" height="32" alt="">Worth Owning</a>'
     '<span>© 2026 · worthowning.net</span></div>\n'
     '</footer>') % (

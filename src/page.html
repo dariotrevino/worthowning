@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Worth Owning · Buy it for life gear, Japanese tools and stainless steel</title>
-<meta name="description" content="A short, personal list of buy it for life products: Japanese tools, stainless steel kitchen and coffee gear, and everyday carry built to last. Most I own, the rest I'd recommend to a friend.">
+<meta name="description" content="A short list of high quality, buy it for life products: Japanese tools, stainless steel kitchen and coffee gear, and everyday carry built to last.">
 <link rel="canonical" href="https://worthowning.net/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#F2F3F1">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Worth Owning">
 <meta property="og:title" content="Worth Owning · Things you only buy once">
-<meta property="og:description" content="A short, personal list of buy it for life products: Japanese craft, stainless steel and everyday gear built to last.">
+<meta property="og:description" content="A short list of high quality, buy it for life products: Japanese craft, stainless steel and everyday gear built to last.">
 <meta property="og:url" content="https://worthowning.net/">
 <meta property="og:image" content="https://worthowning.net/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -58,11 +58,11 @@
   </section>
 
   <section class="wrap criteria" id="criteria" aria-labelledby="criteria-h">
-    <h2 id="criteria-h">Three tests before anything gets listed</h2>
+    <h2 id="criteria-h">What it takes to make the list</h2>
     <ul class="tests">
       <li><h3>Built to last</h3><p>Good materials, honest construction and a maker with a track record. Ideally you only buy it once.</p></li>
       <li><h3>Earns its place</h3><p>It does its job well enough that you stop thinking about it.</p></li>
-      <li><h3>Used or vouched for</h3><p>Some of these I own and use. The rest I trust enough to recommend to a friend.</p></li>
+      <li><h3>Well reviewed</h3><p>Strong reviews and a reputation for quality, not just good marketing.</p></li>
     </ul>
   </section>
 
@@ -80,7 +80,6 @@
     var n = 0;
     Array.prototype.forEach.call(items, function (li) {
       var ok = f === "all" ||
-        (f === "yours" && li.hasAttribute("data-yours")) ||
         li.getAttribute("data-cat") === f ||
         (" " + li.getAttribute("data-tags") + " ").indexOf(" " + f + " ") !== -1;
       li.hidden = !ok;

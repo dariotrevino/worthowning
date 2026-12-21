@@ -91,7 +91,7 @@ h1 em{font-style:italic}
   background:none;border:0;cursor:pointer;white-space:nowrap;
   font:500 .9rem/1 var(--font-body);color:var(--muted);
 }
-@media (max-width:560px){.tab{padding:0 11px}}
+@media (max-width:560px){.tab{padding:0 9px}.tabs .sep{margin:0 3px}}
 .tab:hover{color:var(--ink)}
 .tab[aria-pressed="true"]{background:var(--tile);color:var(--ink)}
 .sep{flex:none;width:1px;height:14px;margin:0 8px;background:var(--line)}

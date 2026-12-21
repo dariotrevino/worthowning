@@ -59,7 +59,6 @@
         "japan",
         "stainless"
       ],
-      "yours": true,
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B07HHZWF57",
       "image": "images/green-bell-g-1205.webp",
@@ -77,7 +76,6 @@
         "forever",
         "japan"
       ],
-      "yours": true,
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B06XX4G5XT",
       "image": "images/snow-peak-ti-single.webp",
@@ -97,7 +95,6 @@
       "tags": [
         "stainless"
       ],
-      "yours": true,
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B0BF7HJ8MX",
       "image": "images/fellow-stagg-ekg-pro.webp",
@@ -116,7 +113,6 @@
         "japan",
         "stainless"
       ],
-      "yours": true,
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B0006O87O6",
       "image": "images/olfa-svr-2.webp",
@@ -131,7 +127,6 @@
       "slug": "marvis-whitening-mint-toothpaste",
       "cat": "grooming",
       "tags": [],
-      "yours": true,
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B000MEKG30",
       "image": "images/marvis-whitening-mint.webp",
@@ -148,7 +143,6 @@
       "tags": [
         "forever"
       ],
-      "yours": true,
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B001E5FLT0",
       "image": "images/zippo-brushed-chrome.webp",
@@ -162,7 +156,6 @@
         "forever",
         "stainless"
       ],
-      "yours": true,
       "store": "Amazon",
       "brand": "Stanley",
       "name": "Textured Everyday Tumbler, 20 oz",
@@ -179,7 +172,6 @@
       "tags": [
         "stainless"
       ],
-      "yours": true,
       "store": "Amazon",
       "brand": "Stanley",
       "name": "Quick Flip GO Bottle, 36 oz",
@@ -197,7 +189,6 @@
         "forever",
         "stainless"
       ],
-      "yours": true,
       "store": "Amazon",
       "brand": "Stanley",
       "name": "Classic Legendary Camp Mug",
@@ -212,7 +203,6 @@
     },
     {
       "tags": [],
-      "yours": true,
       "store": "Amazon",
       "brand": "Samsonite",
       "name": "Proxis Global Carry-On Spinner",
@@ -243,7 +233,6 @@
       "tags": [
         "stainless"
       ],
-      "yours": true,
       "store": "Amazon",
       "brand": "Nite Ize",
       "name": "S-Biner SlideLock Stainless, Size 3",
@@ -258,7 +247,6 @@
     },
     {
       "tags": [],
-      "yours": true,
       "store": "Amazon",
       "brand": "Nomad",
       "name": "Base One Max 3-in-1 Charger",
@@ -275,7 +263,6 @@
     },
     {
       "tags": [],
-      "yours": true,
       "store": "Amazon",
       "brand": "Nomad",
       "name": "Traditional Leather Case, iPhone 17 Pro Max",
@@ -293,7 +280,6 @@
     },
     {
       "tags": [],
-      "yours": true,
       "store": "Amazon",
       "brand": "Apple",
       "name": "EarPods (USB-C)",
@@ -310,7 +296,6 @@
       "tags": [
         "japan"
       ],
-      "yours": true,
       "store": "Amazon",
       "brand": "G-Shock",
       "name": "G-Steel GBM2100A-1A2",
@@ -327,7 +312,6 @@
       "tags": [
         "stainless"
       ],
-      "yours": true,
       "store": "Amazon",
       "brand": "Tissot",
       "name": "PRX Powermatic 80",
@@ -342,7 +326,6 @@
     },
     {
       "tags": [],
-      "yours": true,
       "store": "Amazon",
       "brand": "London Fog",
       "name": "Auburn Zip-Front Golf Jacket",
@@ -373,7 +356,6 @@
       "tags": [
         "forever"
       ],
-      "yours": true,
       "store": "Amazon",
       "brand": "Knipex",
       "name": "Cobra Water Pump Pliers, 10 in.",
@@ -396,7 +378,6 @@
       ],
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B00G2XGC88",
-      "yours": true,
       "image": "images/lodge-skillet.webp",
       "why": [
         "A seasoned cast iron skillet from Lodge, which has made cast iron in South Pittsburg, Tennessee since 1896 and is still family owned. It ships seasoned and ready to cook, with a holder for the hot handle.",
@@ -407,7 +388,6 @@
       "tags": [
         "forever"
       ],
-      "yours": true,
       "store": "Amazon",
       "brand": "Ridge",
       "name": "The Ridge Wallet",
@@ -422,7 +402,6 @@
     },
     {
       "tags": [],
-      "yours": true,
       "store": "Amazon",
       "brand": "Logitech",
       "name": "MX Master 4 Mouse",
@@ -437,7 +416,6 @@
     },
     {
       "tags": [],
-      "yours": true,
       "store": "Amazon",
       "brand": "JoyJolt",
       "name": "Savor Double Wall Glasses",
@@ -454,7 +432,6 @@
       "tags": [
         "forever"
       ],
-      "yours": true,
       "store": "Amazon",
       "brand": "Fisher",
       "name": "Space Pen, Chrome Astronaut",
@@ -471,7 +448,6 @@
       "tags": [
         "stainless"
       ],
-      "yours": true,
       "store": "Amazon",
       "brand": "Ninja",
       "name": "Luxe Café Premier ES601",
@@ -489,7 +465,6 @@
         "forever",
         "japan"
       ],
-      "yours": true,
       "store": "Amazon",
       "brand": "Toyo",
       "name": "ST-350 Steel 2-Tier Tool Box",
@@ -506,7 +481,6 @@
       "tags": [
         "forever"
       ],
-      "yours": true,
       "store": "Amazon",
       "brand": "Darn Tough",
       "name": "Run No Show Tab Socks, Ultra-Lightweight",
@@ -521,7 +495,6 @@
     },
     {
       "tags": [],
-      "yours": true,
       "store": "Amazon",
       "brand": "Hoshanho",
       "name": "Chef's Knife, 8 inch",
@@ -550,7 +523,6 @@
         "A stainless steel pour over dripper made in Japan by Kalita. The flat bottom and three small holes control the flow, so the coffee bed extracts evenly even if your pour isn't perfect.",
         "The 185 brews 2 to 4 cups and uses Kalita's wave filters, which barely touch the walls to keep temperature stable. Stainless steel won't crack like ceramic or glass, and it's dishwasher safe."
       ],
-      "yours": true,
       "image": "images/kalita-wave-185.webp"
     },
     {
@@ -568,8 +540,7 @@
         "Screw removal pliers from Engineer, a tool maker in Osaka. Vertical grooves in the jaws bite into a screw head from the side, so you can twist out stripped, rusted or tamper proof screws that a screwdriver can't move.",
         "Made in Japan from hardened carbon steel, it fits screw heads from 3 to 9.5 mm and works as a regular pair of gripping pliers the rest of the time. One stripped screw is all it takes to justify it."
       ],
-      "image": "images/engineer-pz-58.webp",
-      "yours": true
+      "image": "images/engineer-pz-58.webp"
     },
     {
       "brand": "Leatherman",
@@ -586,7 +557,6 @@
         "Leatherman's best selling multi tool: 18 tools, with the blades, saw and file reachable from the outside without opening the pliers. Everything opens with one hand and locks in place.",
         "The wire cutters are replaceable when they eventually dull, the bit driver swaps tips for different screws, and every Wave Plus comes from Leatherman's factory in Portland, Oregon with a 25 year warranty."
       ],
-      "yours": true,
       "image": "images/leatherman-wave-plus.webp"
     },
     {
@@ -688,7 +658,6 @@
         "forever",
         "stainless"
       ],
-      "yours": true,
       "why": [
         "Four 16 ounce pint cups made from 304 food grade stainless steel, polished on the outside and electropolished inside. They stack, go in the dishwasher and weigh almost nothing.",
         "Glass pints chip and break; these won't. They work for water, beer or iced coffee, at home, by the pool or at the campsite, and they'll still look the same in twenty years."
