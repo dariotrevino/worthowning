@@ -70,6 +70,10 @@
     {
       "id": "stainless",
       "label": "Stainless steel"
+    },
+    {
+      "id": "travel",
+      "label": "Travel"
     }
   ],
   "products": [
@@ -98,7 +102,8 @@
       "cat": "carry",
       "tags": [
         "forever",
-        "japan"
+        "japan",
+        "travel"
       ],
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B06XX4G5XT",
@@ -245,7 +250,8 @@
     },
     {
       "tags": [
-        "stainless"
+        "stainless",
+        "travel"
       ],
       "store": "Amazon",
       "brand": "Stanley",
@@ -312,7 +318,9 @@
       "cat": "carry",
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B0DYL5F7QL",
-      "tags": [],
+      "tags": [
+        "travel"
+      ],
       "why": [
         "A hardside spinner from Travelpro, the brand a Northwest Airlines pilot started after inventing the rolling carry-on in 1987. The polycarbonate shell flexes on impact to resist cracking, and the whole case weighs 6.4 pounds.",
         "It measures 22 by 14 by 9 inches with the wheels and handle, which is the carry-on limit on American, Delta and United. It expands 2 inches when you need more room, but zip it back in before you fly. Travelpro backs it with a limited lifetime warranty."
@@ -324,7 +332,8 @@
     },
     {
       "tags": [
-        "stainless"
+        "stainless",
+        "travel"
       ],
       "store": "Amazon",
       "brand": "Nite Ize",
@@ -629,7 +638,8 @@
     },
     {
       "tags": [
-        "forever"
+        "forever",
+        "travel"
       ],
       "store": "Amazon",
       "brand": "Darn Tough",
@@ -838,7 +848,9 @@
       "store": "Amazon",
       "url": "https://www.amazon.com/dp/B0FQFB8FMG",
       "slug": "apple-airpods-pro-3",
-      "tags": [],
+      "tags": [
+        "travel"
+      ],
       "why": [
         "Apple's best everyday earbuds, with active noise cancellation, transparency mode, a hearing aid feature and heart rate sensing for workouts. They charge over USB-C.",
         "Earbuds are not buy it forever, since batteries fade after a few years. But if you live in the Apple ecosystem, these are the ones to own."

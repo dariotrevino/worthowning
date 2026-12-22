@@ -82,6 +82,24 @@
       ],
       "guides": ["coffee-gear-that-lasts", "japanese-tools-worth-owning"],
       "share": ["lodge-cast-iron-skillet-with-handle-holder", "victorinox-rex-peeler", "john-boos-maple-cutting-board-20-x-15", "peugeot-paris-uselect-pepper-mill-9-inch"]
+    },
+    {
+      "slug": "travel",
+      "filter": "travel",
+      "label": "Travel",
+      "title": "Travel Gear Worth Buying: Carry-On Luggage and Packing Essentials",
+      "h1": "Travel gear worth packing",
+      "description": "Travel picks chosen for quality: a light hardside carry-on, noise cancelling earbuds, an insulated bottle, a titanium cup and merino socks.",
+      "intro": [
+        "Travel is hard on things. Bags get dropped, zippers get forced, and whatever is flimsy fails a long way from home. Everything here is light for what it does and well made enough to go again next year.",
+        "The bag sets the rules. The Travelpro measures 22 by 14 by 9 inches with its wheels and handle, which is the carry-on limit on American, Delta and United. The rest has to earn its space next to it."
+      ],
+      "groups": [
+        {"heading": "For the flight", "text": "The bag for overhead, quiet for the cabin, and a bottle to fill up after security.", "picks": ["travelpro-maxlite-air-v2-hardside-carry-on", "apple-airpods-pro-3", "stanley-quick-flip-go-bottle-36-oz"]},
+        {"heading": "In the bag", "text": "Small things that weigh next to nothing.", "picks": ["snow-peak-ti-single-450-cup", "darn-tough-run-no-show-tab-socks-ultra-lightweight", "nite-ize-s-biner-slidelock-stainless-size-3"]}
+      ],
+      "guides": ["coffee-gear-that-lasts", "everyday-objects-with-a-war-story"],
+      "share": ["travelpro-maxlite-air-v2-hardside-carry-on", "apple-airpods-pro-3", "snow-peak-ti-single-450-cup", "stanley-quick-flip-go-bottle-36-oz"]
     }
   ]
 }
