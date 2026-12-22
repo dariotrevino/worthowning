@@ -515,6 +515,28 @@
       "image": "images/kalita-wave-185.webp"
     },
     {
+      "brand": "Bialetti",
+      "name": "Moka Express, 6 Cup",
+      "slug": "bialetti-moka-express-6-cup",
+      "cat": "coffee",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B00004RFRU",
+      "tags": [
+        "forever"
+      ],
+      "why": [
+        "The original stovetop moka pot, made in Italy. Water heats in the bottom, pressure pushes it up through the grounds, and strong, rich coffee collects in the top. No pods, no paper filters, nothing to plug in.",
+        "It lasts because there's so little to go wrong. The body is aluminum, the eight sided shape goes back to 1933, and the rubber gasket, the part that wears out, can be replaced. Rinse it with warm water and skip the soap and dishwasher. Cups here means espresso cups, so the 6 cup makes about 9 ounces. It works on gas and electric stoves, and induction needs an adapter plate."
+      ],
+      "story": [
+        "Alfonso Bialetti spent about ten years working with aluminum in France, then came home to Piedmont in northern Italy and opened his own workshop. In 1933 he created a pot that brewed with pressure like the big café machines, but was small enough for a kitchen stove. Legend says the idea came from watching women wash clothes in a boiler that pushed hot, soapy water up through a tube.",
+        "The metal fit the moment. Mussolini's government was promoting aluminum as central to Italy's economy, and the pot looked shiny and futuristic. But it was still a small trade, sold mostly at local fairs and markets, when Italy entered World War II.",
+        "Alfonso's son Renato was held in a German prison camp during the war. He came back, took over the shop in 1946, and bet the whole business on this one pot. As Italy rebuilt and incomes rose, the Moka Express became as recognizable as the Vespa and the Fiat 500.",
+        "The little man with the mustache arrived in 1953, a caricature of Renato himself. The design is now in the Museum of Modern Art's collection in New York. When Renato died in 2016, his ashes were placed in a large replica of the pot."
+      ],
+      "image": "images/bialetti-moka-express-6-cup.webp"
+    },
+    {
       "brand": "Engineer",
       "name": "PZ-58 Screw Removal Pliers",
       "slug": "engineer-pz-58-screw-removal-pliers",
@@ -734,6 +756,27 @@
         "Set the timer at night and wake up to hot rice, and it keeps the rest warm. The nonstick pot is the part that wears, so use the included spoon and skip metal utensils."
       ],
       "image": "images/zojirushi-neuro-fuzzy.webp"
+    },
+    {
+      "brand": "Benriner",
+      "name": "No. 64 Mandoline Slicer",
+      "slug": "benriner-no-64-mandoline-slicer",
+      "cat": "kitchen",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B01CZXJJBU",
+      "tags": [
+        "forever",
+        "japan",
+        "stainless"
+      ],
+      "why": [
+        "A handheld mandoline made in Japan with stainless steel blades. A dial sets the slice thickness, and three comb blades turn the same stroke into fine, medium or coarse julienne.",
+        "Benriner says this is the version professionals prefer. The bed moves up and down evenly, so both sides of a slice come out the same thickness, and it has a nonskid base and a groove that hooks over a bowl. It comes apart for cleaning. The blade is seriously sharp, so use the finger guard."
+      ],
+      "story": [
+        "Benriner's story starts in 1934. Restaurants near the founder were short on staff, so he borrowed the idea of a carpenter's plane and built a tool for shredding daikon radish. The company still makes its slicers in Japan, and they're used in kitchens around the world."
+      ],
+      "image": "images/benriner-no-64-mandoline.webp"
     },
     {
       "brand": "Kiehl's",

@@ -15,8 +15,9 @@ sitemap until you write it, so Google never sees a page with no text on it.
 There are no prices on purpose. Amazon only lets affiliates show prices that come
 from its own API, so do not type them in by hand.
 
-Optional per pick: "old_slugs" (list of past slugs to redirect here) and "button"
-(replaces the "View at <store>" text).
+Optional per pick: "old_slugs" (list of past slugs to redirect here), "button"
+(replaces the "View at <store>" text) and "story" (a list of paragraphs on the
+history of the product, shown under the buy button as "The story").
 """
 import datetime, html, json, os, re, shutil
 
@@ -219,6 +220,10 @@ for p in live:
     why = "".join("<p>%s</p>" % e(s.strip()) for s in p.get("why", []) if (s or "").strip())
     why = '<div class="why">%s</div>' % why if why else ""
 
+    story = "".join("<p>%s</p>" % e(s.strip()) for s in p.get("story", []) if (s or "").strip())
+    if story:
+        story = '<section class="story" aria-labelledby="story-h"><h2 id="story-h">The story</h2>%s</section>' % story
+
     buy = ""
     if url:
         buy = ('<div class="buy"><a class="btn" href="%s" rel="%s">%s'
@@ -272,6 +277,7 @@ for p in live:
         "{{CHIPS}}": chips,
         "{{WHY}}": why,
         "{{BUY}}": buy,
+        "{{STORY}}": story,
         "{{MORE}}": more_html,
         "{{FOOTER}}": FOOTER,
     }.items():

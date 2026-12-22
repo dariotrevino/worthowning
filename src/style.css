@@ -181,6 +181,10 @@ h2{
 }
 .btn:hover{background:var(--accent)}
 .pick .fineprint{padding:0;margin:16px 0 0}
+.story{margin-top:clamp(48px,7vw,88px);padding-top:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
+.story h2{margin-bottom:clamp(16px,2vw,24px)}
+.story p{max-width:64ch;font-size:1.02rem;line-height:1.65}
+.story p + p{margin-top:16px}
 .more{margin-top:clamp(64px,9vw,120px);padding-top:clamp(32px,5vw,56px);border-top:1px solid var(--line)}
 .more h2{margin-bottom:clamp(20px,3vw,32px)}
 @media (min-width:720px){.more .grid > li:nth-child(4){display:none}}
