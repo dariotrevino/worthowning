@@ -20,6 +20,9 @@ Optional per pick: "old_slugs" (list of past slugs to redirect here), "button"
 (replaces the "View at <store>" text) and "story" (a list of paragraphs on the
 history of the product, shown under the buy button as "The story").
 
+share/<slug>.jpg is the picture shown when a link is shared. After adding a pick or
+guide, or changing a name or photo, run: node tools/share.js
+
 Guides live in guides.json. Each one lists picks by slug with its own text, so a
 guide always uses the same photo and store link as the pick page. The build stops
 if a guide names a slug that isn't on the site.
@@ -104,6 +107,14 @@ def buy_button(p):
             '<svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2 8 8 2M3.2 2H8v4.8" '
             'fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>') % (
         e(url), rel, e(p.get("button") or "View at " + p["store"]))
+
+def share_image(slug):
+    """The picture shown when the page is shared, made by tools/share.js."""
+    path = "share/%s.jpg" % slug
+    if os.path.exists(path):
+        return SITE + path
+    print("No share image for %s. Run: node tools/share.js %s" % (slug, slug))
+    return SITE + "og-image.png"
 
 def json_ld(obj):
     return '<script type="application/ld+json">%s</script>' % (
@@ -302,7 +313,8 @@ for p in live:
         "{{DESCRIPTION}}": e(describe(p)),
         "{{URL}}": full_url,
         "{{ROBOTS}}": "index, follow, max-image-preview:large" if has_copy(p) else "noindex, follow",
-        "{{OG_IMAGE}}": SITE + p["image"] if p.get("image") else SITE + "og-image.png",
+        "{{OG_IMAGE}}": share_image(p["slug"]),
+        "{{OG_ALT}}": e(p["brand"] + " " + p["name"]),
         "{{SCHEMA}}": json_ld(schema),
         "{{ANALYTICS}}": analytics(),
         "{{CSS}}": CSS,
@@ -369,7 +381,7 @@ for g in guides:
     sources = ", ".join('<a href="%s" rel="noopener">%s</a>' % (e(s["url"]), e(s["name"])) for s in g.get("sources", []))
     schema = {"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "@id": full_url + "#article", "headline": g["h1"], "description": g["description"],
-         "url": full_url, "mainEntityOfPage": full_url, "image": SITE + "og-image.png", "inLanguage": "en-US",
+         "url": full_url, "mainEntityOfPage": full_url, "image": share_image(g["slug"]), "inLanguage": "en-US",
          "datePublished": g["published"], "dateModified": g["updated"],
          "author": {"@id": SITE + "#org"},
          "publisher": {"@type": "Organization", "@id": SITE + "#org", "name": "Worth Owning", "url": SITE,
@@ -388,7 +400,8 @@ for g in guides:
         "{{OG_TITLE}}": e(g["title"]),
         "{{DESCRIPTION}}": e(g["description"]),
         "{{URL}}": full_url,
-        "{{OG_IMAGE}}": SITE + "og-image.png",
+        "{{OG_IMAGE}}": share_image(g["slug"]),
+        "{{OG_ALT}}": e(g["h1"]),
         "{{SCHEMA}}": json_ld(schema),
         "{{ANALYTICS}}": analytics(),
         "{{CSS}}": CSS,
