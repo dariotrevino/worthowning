@@ -59,7 +59,8 @@
         {"heading": "Coffee and drinks", "text": "No motors and nothing to plug in.", "picks": ["bialetti-moka-express-6-cup", "kalita-wave-185-stainless-dripper", "snow-peak-ti-single-450-cup", "stanley-classic-legendary-camp-mug", "stanley-textured-everyday-tumbler-20-oz"]},
         {"heading": "Tools", "text": "From Germany, Illinois and Japan.", "picks": ["knipex-cobra-water-pump-pliers-10-in", "estwing-leather-grip-rip-hammer-20-oz", "toyo-st-350-steel-2-tier-tool-box", "engineer-pz-58-screw-removal-pliers", "olfa-svr-2-stainless-knife"]},
         {"heading": "In your pocket", "text": "Small things with long histories, and one modern wallet.", "picks": ["zippo-brushed-chrome-lighter", "opinel-no-8-folding-knife-stainless", "victorinox-spartan-swiss-army-knife", "leatherman-wave-plus", "fisher-space-pen-chrome-astronaut", "ridge-wallet"]},
-        {"heading": "Grooming and socks", "text": "Yes, socks. The guarantee is the reason they're here.", "picks": ["merkur-34c-heavy-duty-safety-razor", "green-bell-takumi-no-waza-nail-clipper-g-1205", "darn-tough-run-no-show-tab-socks-ultra-lightweight"]}
+        {"heading": "Grooming and socks", "text": "Yes, socks. The guarantee is the reason they're here.", "picks": ["merkur-34c-heavy-duty-safety-razor", "green-bell-takumi-no-waza-nail-clipper-g-1205", "darn-tough-run-no-show-tab-socks-ultra-lightweight"]},
+        {"heading": "For travel", "text": "Two for the suitcase, both guaranteed for the long run.", "picks": ["filson-rugged-twill-travel-kit", "eagle-creek-pack-it-reveal-cube-set"]}
       ],
       "guides": ["everyday-objects-with-a-war-story", "coffee-gear-that-lasts"],
       "share": ["estwing-leather-grip-rip-hammer-20-oz", "zippo-brushed-chrome-lighter", "lodge-cast-iron-skillet-with-handle-holder", "bialetti-moka-express-6-cup"]
@@ -89,17 +90,17 @@
       "label": "Travel",
       "title": "Travel Gear Worth Buying: Carry-On Luggage and Packing Essentials",
       "h1": "Travel gear worth packing",
-      "description": "Travel picks chosen for quality: a light hardside carry-on, noise cancelling earbuds, an insulated bottle, a titanium cup and merino socks.",
+      "description": "Travel picks chosen for quality: a light hardside carry-on, a waxed twill toiletry kit, packing cubes, a Braun alarm clock and noise cancelling earbuds.",
       "intro": [
         "Travel is hard on things. Bags get dropped, zippers get forced, and whatever is flimsy fails a long way from home. Everything here is light for what it does and well made enough to go again next year.",
         "The bag sets the rules. The Travelpro measures 22 by 14 by 9 inches with its wheels and handle, which is the carry-on limit on American, Delta and United. The rest has to earn its space next to it."
       ],
       "groups": [
         {"heading": "For the flight", "text": "The bag for overhead, quiet for the cabin, and a bottle to fill up after security.", "picks": ["travelpro-maxlite-air-v2-hardside-carry-on", "apple-airpods-pro-3", "stanley-quick-flip-go-bottle-36-oz"]},
-        {"heading": "In the bag", "text": "Small things that weigh next to nothing.", "picks": ["snow-peak-ti-single-450-cup", "darn-tough-run-no-show-tab-socks-ultra-lightweight", "nite-ize-s-biner-slidelock-stainless-size-3"]}
+        {"heading": "In the bag", "text": "A kit for the bathroom, cubes for the clothes, and small things that earn their space.", "picks": ["filson-rugged-twill-travel-kit", "eagle-creek-pack-it-reveal-cube-set", "braun-classic-travel-alarm-clock-bc02x", "snow-peak-ti-single-450-cup", "darn-tough-run-no-show-tab-socks-ultra-lightweight", "nite-ize-s-biner-slidelock-stainless-size-3"]}
       ],
       "guides": ["coffee-gear-that-lasts", "everyday-objects-with-a-war-story"],
-      "share": ["travelpro-maxlite-air-v2-hardside-carry-on", "apple-airpods-pro-3", "snow-peak-ti-single-450-cup", "stanley-quick-flip-go-bottle-36-oz"]
+      "share": ["travelpro-maxlite-air-v2-hardside-carry-on", "filson-rugged-twill-travel-kit", "braun-classic-travel-alarm-clock-bc02x", "eagle-creek-pack-it-reveal-cube-set"]
     }
   ]
 }

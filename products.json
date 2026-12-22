@@ -19,10 +19,10 @@
     }
   ],
   "newest": [
-    "victorinox-spartan-swiss-army-knife",
-    "merkur-34c-heavy-duty-safety-razor",
-    "estwing-leather-grip-rip-hammer-20-oz",
-    "victorinox-rex-peeler"
+    "filson-rugged-twill-travel-kit",
+    "braun-classic-travel-alarm-clock-bc02x",
+    "eagle-creek-pack-it-reveal-cube-set",
+    "victorinox-spartan-swiss-army-knife"
   ],
   "categories": [
     {
@@ -328,6 +328,65 @@
       "image": "images/travelpro-maxlite-air-v2.webp",
       "old_slugs": [
         "samsonite-proxis-global-carry-on-spinner"
+      ]
+    },
+    {
+      "brand": "Filson",
+      "name": "Rugged Twill Travel Kit, Otter Green",
+      "slug": "filson-rugged-twill-travel-kit",
+      "cat": "carry",
+      "tags": [
+        "forever",
+        "travel"
+      ],
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0DK623YM5",
+      "image": "images/filson-travel-kit-otter-green.webp",
+      "why": [
+        "A toiletry bag built like work gear. The outside is Filson's Rugged Twill, a heavy cotton that's lightly waxed to shed water. The handle and the strips along the zipper are bridle leather, the zipper is rustproof brass, and a coated nylon lining keeps a leak from reaching your clothes.",
+        "It holds 5 liters, which is big for a toiletry bag, so it suits a longer trip better than a small backpack. It's sewn in the USA with imported material, and Filson backs it with a limited lifetime guarantee. Wipe it clean and condition the leather now and then. It isn't one for the washing machine."
+      ],
+      "story": [
+        "In the summer of 1897 the steamship Portland docked in Seattle loaded with gold from the Klondike. The rush was on, and thousands of people came through the city on their way north. Most of them needed clothes and gear for a place far colder and rougher than home.",
+        "Clinton C. Filson opened a store that same year, a short walk from the waterfront, to outfit them. He made his own goods, mostly wool: heavy coats, blankets and knits. The company was called C.C. Filson's Pioneer Alaska Clothing and Blanket Manufacturers.",
+        "Plenty of prospectors came back with little to show for the trip. Filson outlasted the rush by dressing the people who worked outside for a living, loggers especially. In 1914 he patented the Cruiser, a work coat with pockets for maps and surveying tools. The travel kit comes from that same line of thinking: heavy cloth, real leather, and a zipper that won't rust."
+      ]
+    },
+    {
+      "brand": "Braun",
+      "name": "Classic Travel Alarm Clock BC02X, Black",
+      "slug": "braun-classic-travel-alarm-clock-bc02x",
+      "cat": "tech",
+      "tags": [
+        "travel"
+      ],
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B07P1B3J8X",
+      "image": "images/braun-bc02x-travel-alarm-clock-black.webp",
+      "why": [
+        "A tiny square alarm clock, about 2.2 inches on each side, with a dial you can read at a glance. The hour and minute hands have luminous tips, the second hand is yellow, and the quartz movement is quiet. The alarm starts soft and gets faster and louder until you turn it off.",
+        "It does one job, so your phone can charge across the room. Snooze gives you five more minutes, and the light stays on for five seconds. It runs on one AA battery, which isn't in the box. Some buyers find the light dim, and the warranty is two years, so this one is here for its design and not as a buy it forever pick."
+      ],
+      "story": [
+        "Braun got into clocks in 1971. Much of that work came from Dietrich Lubs, a designer on the team led by Dieter Rams. Rams had a short rule for everything they made: less, but better.",
+        "You can see it on this dial. The numbers are plain, the hands are easy to tell apart, and color only shows up where it helps: yellow for the second hand, a touch of green for the alarm. That yellow hand became a Braun signature. The BC02X comes from the AB 1, a travel alarm Lubs designed in the late 1980s, with an updated movement and glowing tips on the hands."
+      ]
+    },
+    {
+      "brand": "Eagle Creek",
+      "name": "Pack-It Reveal Packing Cube Set, XS/S/M, Storm Grey",
+      "slug": "eagle-creek-pack-it-reveal-cube-set",
+      "cat": "carry",
+      "tags": [
+        "forever",
+        "travel"
+      ],
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0D5FCKC8W",
+      "image": "images/eagle-creek-pack-it-reveal-set-storm-grey.webp",
+      "why": [
+        "Three packing cubes that turn a suitcase into drawers. The mesh tops let you see what's inside, and the sides hold their shape so they stack. The medium fits shirts and pants, the small fits underwear and socks, and the extra small is for cables and other loose things. All three together weigh about 8 ounces.",
+        "Eagle Creek says it pioneered the packing cube in 1996. The fabric is recycled polyester and resists water, though the mesh won't hold back a spill or a smell. These organize your clothes but don't compress them. The No Matter What warranty covers the gear for its whole life, broken zippers included."
       ]
     },
     {
