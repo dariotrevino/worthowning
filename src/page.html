@@ -46,10 +46,14 @@
     <p class="lede">Japanese craft, stainless steel and things you only buy once.</p>
   </section>
 
+  {{STORIES}}
+
   <div class="wrap">{{GUIDES}}</div>
 
-  <section class="wrap" id="picks" aria-labelledby="picks-h">
-    <h2 class="sr-only" id="picks-h">Picks</h2>
+  {{NEWEST}}
+
+  <section class="wrap row" id="picks" aria-labelledby="picks-h">
+    <div class="row-head"><h2 id="picks-h">The full list</h2></div>
     <div class="filters">
       <div class="tabs" id="tabs" role="group" aria-label="Filter the list">{{TABS}}</div>
     </div>
@@ -79,7 +83,10 @@
   var tabs = document.querySelectorAll("#tabs .tab");
   var items = document.querySelectorAll("#grid > li");
   var status = document.getElementById("status");
+  var picks = document.getElementById("picks");
+  var current = "all";
   function show(f) {
+    current = f;
     var n = 0;
     Array.prototype.forEach.call(items, function (li) {
       var ok = f === "all" ||
@@ -93,15 +100,23 @@
     });
     status.textContent = "Showing " + n + " picks.";
   }
-  function fromHash() {
-    var h = (location.hash || "").replace("#", "");
-    for (var i = 0; i < tabs.length; i++) if (tabs[i].getAttribute("data-filter") === h) { show(h); return; }
+  function has(f) {
+    return Array.prototype.some.call(tabs, function (b) { return b.getAttribute("data-filter") === f; });
   }
+  /* A link such as /#kitchen or /#story picks the filter and goes to the list. */
+  function fromHash() {
+    var h = location.hash.slice(1);
+    if (has(h) && h !== current) { show(h); picks.scrollIntoView(); }
+  }
+  document.getElementById("all-stories").addEventListener("click", function () {
+    show("story");
+    picks.scrollIntoView();
+  });
   Array.prototype.forEach.call(tabs, function (b) {
     b.addEventListener("click", function () {
       var f = b.getAttribute("data-filter");
-      try { if (location.hash !== "#" + f) location.hash = f; } catch (e) {}
       show(f);
+      try { if (location.hash !== "#" + f) location.hash = f; } catch (e) {}
     });
   });
   window.addEventListener("hashchange", fromHash);

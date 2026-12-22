@@ -1,5 +1,5 @@
 // Makes the 1200x630 pictures that show up when someone shares a link:
-//   share/<slug>.jpg for every live pick and every guide.
+//   share/<slug>.jpg for every live pick, guide and collection.
 // Run it after adding a pick or guide, or changing a name or photo, then run build.py:
 //   node tools/share.js            all of them
 //   node tools/share.js some-slug  just the ones named
@@ -11,6 +11,7 @@ process.chdir(path.join(__dirname, ".."));
 const read = f => JSON.parse(fs.readFileSync(f, "utf8"));
 const picks = read("products.json").products.filter(p => !p.pending && p.image);
 const guides = read("guides.json").guides;
+const collections = read("collections.json").collections;
 const bySlug = Object.fromEntries(picks.map(p => [p.slug, p]));
 const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const TYPES = { ".webp": "image/webp", ".png": "image/png", ".jpg": "image/jpeg" };
@@ -43,9 +44,11 @@ const page = (over, title, art) => `<!doctype html><meta charset="utf-8">${fonts
 <div class="mid"><p class="over">${esc(over)}</p><h1>${keep(title)}</h1></div><p class="site">worthowning.net</p></div>${art}`;
 const tile = (p, cls = "") => `<div class="tile ${cls}"><img src="${uri(p.image)}"></div>`;
 
+const four = slugs => `<div class="four">${slugs.map(s => tile(bySlug[s])).join("")}</div>`;
 const jobs = [
   ...guides.map(g => ({ slug: g.slug, html: page(`Guide · ${g.items.length} picks`, g.h1,
-    `<div class="four">${(g.share || g.items.slice(0, 4).map(i => i.slug)).map(s => tile(bySlug[s])).join("")}</div>`) })),
+    four(g.share || g.items.slice(0, 4).map(i => i.slug))) })),
+  ...collections.map(c => ({ slug: c.slug, html: page(c.label, c.h1, four(c.share)) })),
   ...picks.map(p => ({ slug: p.slug, html: page(p.brand, p.name, tile(p, "one")) })),
 ];
 const only = process.argv.slice(2);

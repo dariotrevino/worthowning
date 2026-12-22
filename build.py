@@ -6,6 +6,7 @@ Edit products.json to add, remove or change picks, then run this again.
 Writes:
   index.html                 home page with the grid
   guides/<slug>/index.html   one page per guide in guides.json
+  collections/<slug>/index.html  one page per list in collections.json
   picks/<slug>/index.html    one page per pick (plus a redirect for each "old_slugs" entry)
   sitemap.xml, robots.txt
 
@@ -26,6 +27,14 @@ guide, or changing a name or photo, run: node tools/share.js
 Guides live in guides.json. Each one lists picks by slug with its own text, so a
 guide always uses the same photo and store link as the pick page. The build stops
 if a guide names a slug that isn't on the site.
+
+Collections live in collections.json. Each one is the page for a tag or category
+("filter"), split into groups. A pick that has the tag but isn't in a group yet is
+still shown, under "Also on this list", and the build prints a reminder.
+
+Home page rows are set at the top of products.json: "home_stories" (pick plus a one
+line hook taken from its story) and "newest" (put a new pick's slug first; the first
+four are used).
 """
 import datetime, html, json, os, re, shutil
 
@@ -36,7 +45,9 @@ CSS = open("src/style.css", encoding="utf-8").read()
 HOME = open("src/page.html", encoding="utf-8").read()
 PRODUCT = open("src/product.html", encoding="utf-8").read()
 GUIDE = open("src/guide.html", encoding="utf-8").read()
+COLLECTION = open("src/collection.html", encoding="utf-8").read()
 guides = json.load(open("guides.json", encoding="utf-8"))["guides"]
+collections = json.load(open("collections.json", encoding="utf-8"))["collections"]
 TAG = data.get("amazon_tag", "")
 cats = {c["id"]: c["label"] for c in data["categories"]}
 tags = {t["id"]: t["label"] for t in data["tags"]}
@@ -101,12 +112,23 @@ def has_copy(p):
 def guide_url(g):
     return "/guides/%s/" % g["slug"]
 
-def buy_button(p):
+def collection_url(c):
+    return "/collections/%s/" % c["slug"]
+
+def filter_url(f):
+    """The page for a tag or category if it has one, otherwise the filtered home page."""
+    for c in collections:
+        if c["filter"] == f:
+            return collection_url(c)
+    return "/#" + f
+
+def buy_button(p, bid=""):
+    # The id tells the two buttons on a pick page apart in Google Analytics.
     url, rel, paid = store_link(p)
-    return ('<a class="btn" href="%s" rel="%s">%s'
+    return ('<a class="btn"%s href="%s" rel="%s">%s'
             '<svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2 8 8 2M3.2 2H8v4.8" '
             'fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>') % (
-        e(url), rel, e(p.get("button") or "View at " + p["store"]))
+        ' id="%s"' % bid if bid else "", e(url), rel, e(p.get("button") or "View at " + p["store"]))
 
 def share_image(slug):
     """The picture shown when the page is shared, made by tools/share.js."""
@@ -131,8 +153,9 @@ def analytics():
 def card(p, lazy):
     meta = e(p["brand"]) + (" · " + e(cats[p["cat"]]) if p.get("cat") else "")
     return ('<a class="card" href="%s">%s<div class="info"><p class="meta">%s</p>'
-            '<h3 class="name">%s</h3></div></a>') % (
-        page_url(p), art(p, lazy=lazy), meta, name_html(p["name"]))
+            '<h3 class="name">%s</h3></div>%s</a>') % (
+        page_url(p), art(p, lazy=lazy), meta, name_html(p["name"]),
+        '<span class="has-story">Story</span>' if p.get("story") else "")
 
 
 # ---------- checks ----------
@@ -162,6 +185,25 @@ for g in guides:
         if s not in by_slug or s not in listed:
             raise SystemExit("Guide %r names %r, which isn't a live pick in that guide" % (g["slug"], s))
 
+def in_filter(p, f):
+    return p.get("cat") == f or f in p.get("tags", [])
+for c in collections:
+    if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", c["slug"]) or not (c["filter"] in cats or c["filter"] in tags):
+        raise SystemExit("Bad slug or filter in collection %r" % c["slug"])
+    grouped = [s for gr in c["groups"] for s in gr["picks"]]
+    for s in grouped:
+        if s not in by_slug or not in_filter(by_slug[s], c["filter"]) or grouped.count(s) > 1:
+            raise SystemExit("Collection %r: %r isn't a live pick with that tag, or is listed twice" % (c["slug"], s))
+    for s in c["guides"]:
+        if s not in [g["slug"] for g in guides]:
+            raise SystemExit("Collection %r names unknown guide %r" % (c["slug"], s))
+for s in [h["slug"] for h in data["home_stories"]] + data["newest"]:
+    if s not in by_slug:
+        raise SystemExit("The home page rows name %r, which isn't a live pick" % s)
+for h in data["home_stories"]:
+    if not by_slug[h["slug"]].get("story"):
+        raise SystemExit("%r is in home_stories but has no story" % h["slug"])
+
 def guide_list(gs, heading, hid, cls="guides"):
     return ('<section class="%s" id="%s" aria-labelledby="%s-h"><h2 id="%s-h">%s</h2><ul>%s</ul></section>') % (
         cls, hid, hid, hid, e(heading), "".join(
@@ -175,7 +217,7 @@ def tab(fid, label, on=False):
     return '<button class="tab" type="button" data-filter="%s" aria-pressed="%s">%s</button>' % (
         fid, "true" if on else "false", e(label))
 
-tabs = [tab("all", "All", True)]
+tabs = [tab("all", "All", True), tab("story", "Stories")]
 tabs += [tab(t["id"], t["label"]) for t in data["tags"]]
 tabs.append('<span class="sep" aria-hidden="true"></span>')
 tabs += [tab(c["id"], c["label"]) for c in data["categories"]]
@@ -183,8 +225,19 @@ tabs += [tab(c["id"], c["label"]) for c in data["categories"]]
 items = []
 for i, p in enumerate(live):
     items.append('<li data-cat="%s" data-tags="%s">%s</li>' % (
-        e(p.get("cat") or ""), e(" ".join(p.get("tags", []))),
-        card(p, lazy=i >= 6)))
+        e(p.get("cat") or ""), e(" ".join(p.get("tags", []) + (["story"] if p.get("story") else []))),
+        card(p, lazy=True)))
+
+stories = "".join(
+    '<li><a class="tale" href="%s">%s<h3>%s</h3><p class="meta">%s</p></a></li>' % (
+        page_url(p), art(p), e(h["hook"]), e(p["brand"] + " " + p["name"]))
+    for h, p in ((h, by_slug[h["slug"]]) for h in data["home_stories"]))
+stories = ('<section class="wrap row" id="stories" aria-labelledby="stories-h"><div class="row-head">'
+           '<h2 id="stories-h">Picks with a story</h2><a id="all-stories" href="#story">All %d stories</a></div>'
+           '<ul class="tales">%s</ul></section>') % (sum(1 for p in live if p.get("story")), stories)
+newest = ('<section class="wrap row" id="newest" aria-labelledby="newest-h"><div class="row-head">'
+          '<h2 id="newest-h">Newest</h2></div><ul class="grid four">%s</ul></section>') % "".join(
+    "<li>%s</li>" % card(by_slug[s], lazy=True) for s in data["newest"][:4])
 
 home_schema = {
     "@context": "https://schema.org",
@@ -208,16 +261,20 @@ FOOTER = (
     '<footer class="wrap foot">\n'
     '  <p class="notice">Some links are affiliate links, so I may earn a commission if you buy through them.%s '
     'Picks are chosen for quality, based on reviews, materials and the maker\'s track record.%s</p>\n'
+    '  <p class="lists">Lists: %s</p>\n'
     '  <div class="foot-row"><a class="wordmark" href="/"><img class="mark" src="/logo-mark.webp" width="32" height="32" alt="">Worth Owning</a>'
     '<span>© 2026 · worthowning.net</span></div>\n'
     '</footer>') % (
     " As an Amazon Associate I earn from qualifying purchases." if TAG else "",
-    " This site uses Google Analytics to count visits." if data.get("ga_id") else "")
+    " This site uses Google Analytics to count visits." if data.get("ga_id") else "",
+    ", ".join('<a href="%s">%s</a>' % (collection_url(c), e(c["label"])) for c in collections))
 
 home = HOME
 for k, v in {
     "{{CSS}}": CSS,
+    "{{STORIES}}": stories,
     "{{GUIDES}}": guide_list(guides, "Guides", "guides"),
+    "{{NEWEST}}": newest,
     "{{TABS}}": "".join(tabs),
     "{{GRID}}": "\n      " + "\n      ".join(items) + "\n    ",
     "{{FOOTER}}": FOOTER,
@@ -254,10 +311,10 @@ for p in live:
 
     crumbs = '<a href="/">Worth Owning</a> / '
     if cat:
-        crumbs += '<a href="/#%s">%s</a> / ' % (e(cat), e(cats[cat]))
+        crumbs += '<a href="%s">%s</a> / ' % (e(filter_url(cat)), e(cats[cat]))
     crumbs += '<span aria-current="page">%s</span>' % e(p["name"])
 
-    chips = "".join('<a href="/#%s">%s</a>' % (e(t), e(tags[t])) for t in p.get("tags", []) if t in tags)
+    chips = "".join('<a href="%s">%s</a>' % (e(filter_url(t)), e(tags[t])) for t in p.get("tags", []) if t in tags)
     chips = '<p class="chips">%s</p>' % chips if chips else ""
 
     why = "".join("<p>%s</p>" % e(s.strip()) for s in p.get("why", []) if (s or "").strip())
@@ -267,9 +324,15 @@ for p in live:
     if story:
         story = '<section class="story" aria-labelledby="story-h"><h2 id="story-h">The story</h2>%s</section>' % story
 
-    buy = ""
+    buy = buybar = ""
     if url:
-        buy = '<div class="buy">%s</div>' % buy_button(p)
+        buy = '<div class="buy">%s</div>' % buy_button(p, "buy")
+        # Phones only: the same link, kept on screen while the main button isn't.
+        buybar = ('<aside class="buybar" id="buybar" aria-label="Buy"><p><span class="bar-name">%s</span>%s</p>%s</aside>\n'
+                  '<script>(function(){var b=document.getElementById("buybar");if(!window.IntersectionObserver)return;'
+                  'new IntersectionObserver(function(x){b.classList.toggle("off",x[x.length-1].isIntersecting)})'
+                  '.observe(document.getElementById("buy"))})();</script>\n') % (
+            e(p["name"]), '<span class="bar-note">Paid link</span>' if paid else "", buy_button(p, "buy-bar"))
         note = []
         if paid:
             note.append("I may earn a commission if you buy through this link, at no extra cost to you.")
@@ -288,7 +351,7 @@ for p in live:
 
     crumb_items = [{"@type": "ListItem", "position": 1, "name": "Worth Owning", "item": SITE}]
     if cat:
-        crumb_items.append({"@type": "ListItem", "position": 2, "name": cats[cat], "item": SITE + "#" + cat})
+        crumb_items.append({"@type": "ListItem", "position": 2, "name": cats[cat], "item": SITE.rstrip("/") + filter_url(cat)})
     crumb_items.append({"@type": "ListItem", "position": len(crumb_items) + 1, "name": p["name"], "item": full_url})
     schema = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebPage", "@id": full_url, "url": full_url, "name": p["brand"] + " " + p["name"],
@@ -329,6 +392,7 @@ for p in live:
         "{{IN_GUIDES}}": in_guides,
         "{{MORE}}": more_html,
         "{{FOOTER}}": FOOTER,
+        "{{BUYBAR}}": buybar,
     }.items():
         out = out.replace(k, v)
     os.makedirs("picks/" + p["slug"], exist_ok=True)
@@ -424,10 +488,66 @@ for g in guides:
     open("guides/%s/index.html" % g["slug"], "w", encoding="utf-8").write(out)
 
 
+# ---------- collections ----------
+
+if os.path.isdir("collections"):
+    shutil.rmtree("collections")
+
+for c in collections:
+    full_url = SITE.rstrip("/") + collection_url(c)
+    groups = [(gr["heading"], gr["text"], [by_slug[s] for s in gr["picks"]]) for gr in c["groups"]]
+    picks = [p for _, _, ps in groups for p in ps]
+    extra = [p for p in live if in_filter(p, c["filter"]) and p not in picks]
+    if extra:
+        print("Not in a group yet in collection %s: %s" % (c["slug"], ", ".join(p["slug"] for p in extra)))
+        groups.append(("Also on this list", "", extra))
+        picks += extra
+    note = "I may earn a commission if you buy through the links on these pages, at no extra cost to you."
+    if TAG and any(is_amazon(p.get("url")) for p in picks):
+        note += " As an Amazon Associate I earn from qualifying purchases."
+    schema = {"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "@id": full_url, "url": full_url, "name": c["h1"], "description": c["description"],
+         "inLanguage": "en-US", "isPartOf": {"@id": SITE + "#website"},
+         "mainEntity": {"@type": "ItemList", "numberOfItems": len(picks), "itemListElement": [
+             {"@type": "ListItem", "position": i + 1, "name": p["brand"] + " " + p["name"],
+              "url": SITE.rstrip("/") + page_url(p)} for i, p in enumerate(picks)]}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Worth Owning", "item": SITE},
+            {"@type": "ListItem", "position": 2, "name": c["label"], "item": full_url}]},
+    ]}
+    out = COLLECTION
+    for k, v in {
+        "{{TITLE}}": e(c["title"] + " · Worth Owning"),
+        "{{OG_TITLE}}": e(c["title"]),
+        "{{DESCRIPTION}}": e(c["description"]),
+        "{{URL}}": full_url,
+        "{{OG_IMAGE}}": share_image(c["slug"]),
+        "{{OG_ALT}}": e(c["h1"]),
+        "{{SCHEMA}}": json_ld(schema),
+        "{{ANALYTICS}}": analytics(),
+        "{{CSS}}": CSS,
+        "{{CRUMBS}}": '<a href="/">Worth Owning</a> / <span aria-current="page">%s</span>' % e(c["label"]),
+        "{{H1}}": e(c["h1"]),
+        "{{META}}": "%d picks" % len(picks),
+        "{{NOTE}}": note,
+        "{{INTRO}}": paras(c["intro"]),
+        "{{GROUPS}}": "\n    ".join(
+            '<section class="c-group" aria-labelledby="g%d"><h2 id="g%d">%s</h2>%s<ul class="grid">%s</ul></section>' % (
+                i, i, e(h), "<p>%s</p>" % e(t) if t else "",
+                "".join("<li>%s</li>" % card(p, lazy=i > 0) for p in ps))
+            for i, (h, t, ps) in enumerate(groups)),
+        "{{MORE}}": guide_list([g for s in c["guides"] for g in guides if g["slug"] == s], "Read more", "more-guides"),
+        "{{FOOTER}}": FOOTER,
+    }.items():
+        out = out.replace(k, v)
+    os.makedirs("collections/" + c["slug"], exist_ok=True)
+    open("collections/%s/index.html" % c["slug"], "w", encoding="utf-8").write(out)
+
+
 # ---------- sitemap and robots ----------
 
 today = datetime.date.today().isoformat()
-urls = [SITE] + [SITE.rstrip("/") + guide_url(g) for g in guides] + [SITE.rstrip("/") + page_url(p) for p in live if has_copy(p)]
+urls = [SITE] + [SITE.rstrip("/") + guide_url(g) for g in guides] + [SITE.rstrip("/") + collection_url(c) for c in collections] + [SITE.rstrip("/") + page_url(p) for p in live if has_copy(p)]
 open("sitemap.xml", "w", encoding="utf-8").write(
     '<?xml version="1.0" encoding="UTF-8"?>\n'
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -437,5 +557,5 @@ open("robots.txt", "w", encoding="utf-8").write(
     "User-agent: *\nAllow: /\n\nSitemap: %ssitemap.xml\n" % SITE)
 
 written = sum(1 for p in live if has_copy(p))
-print("Built index.html, %d guides and %d pick pages (%d with copy, %d waiting on copy and set to noindex)"
-      % (len(guides), len(live), written, len(live) - written))
+print("Built index.html, %d guides, %d collections and %d pick pages (%d with copy, %d waiting on copy and set to noindex)"
+      % (len(guides), len(collections), len(live), written, len(live) - written))

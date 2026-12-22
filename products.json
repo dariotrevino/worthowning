@@ -1,5 +1,29 @@
 {
   "amazon_tag": "dario0fa-20",
+  "home_stories": [
+    {
+      "slug": "zippo-brushed-chrome-lighter",
+      "hook": "The lighter civilians couldn’t buy"
+    },
+    {
+      "slug": "bialetti-moka-express-6-cup",
+      "hook": "He came home from a prison camp and bet it all on this pot"
+    },
+    {
+      "slug": "fisher-space-pen-chrome-astronaut",
+      "hook": "No, the Soviets didn’t just use a pencil"
+    },
+    {
+      "slug": "seiko-prospex-alpinist-spb155",
+      "hook": "It started as a watch for Japan’s mountain men"
+    }
+  ],
+  "newest": [
+    "merkur-34c-heavy-duty-safety-razor",
+    "estwing-leather-grip-rip-hammer-20-oz",
+    "victorinox-rex-peeler",
+    "chemex-classic-coffeemaker-6-cup"
+  ],
   "categories": [
     {
       "id": "kitchen",

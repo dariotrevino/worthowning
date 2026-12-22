@@ -1,0 +1,87 @@
+{
+  "collections": [
+    {
+      "slug": "japanese",
+      "filter": "japan",
+      "label": "Japanese",
+      "title": "Japanese Products Worth Buying: Kitchen, Tools, Coffee and Watches",
+      "h1": "Japanese design and craft",
+      "description": "Japanese picks chosen for quality: kitchen shears, a mandoline, pour over coffee gear, Osaka tools, a Seiko Alpinist and more, with the reasons behind each one.",
+      "intro": [
+        "Many of the makers here do one thing very well. Green Bell makes nail clippers in Seki, a town known for its blades. Engineer, in Osaka, makes pliers for the screws a screwdriver can't move. Toyo made the world's first seamless steel toolbox in 1969, and it still makes toolboxes in Osaka.",
+        "Japanese here means made in Japan, or from a Japanese brand or designer. Those aren't always the same thing, so where I could confirm that something is made in Japan, its page says so."
+      ],
+      "groups": [
+        {"heading": "In the kitchen", "text": "Shears that come apart for washing, a slicer descended from a carpenter's plane, and a rice cooker you can set the night before.", "picks": ["kai-seki-magoroku-kitchen-shears", "benriner-no-64-mandoline-slicer", "zojirushi-neuro-fuzzy-rice-cooker-ns-zcc10"]},
+        {"heading": "Coffee and camp", "text": "A steel dripper for the counter and a titanium cup for everywhere else.", "picks": ["kalita-wave-185-stainless-dripper", "snow-peak-ti-single-450-cup"]},
+        {"heading": "Tools", "text": "One for boxes, one for stripped screws, and somewhere to keep them both.", "picks": ["olfa-svr-2-stainless-knife", "engineer-pz-58-screw-removal-pliers", "toyo-st-350-steel-2-tier-tool-box"]},
+        {"heading": "Watches and grooming", "text": "An automatic with a mountain history, a solar watch that shrugs off knocks, and the nail clipper from Seki.", "picks": ["seiko-prospex-alpinist-spb155", "g-shock-g-steel-gbm2100a-1a2", "green-bell-takumi-no-waza-nail-clipper-g-1205"]},
+        {"heading": "Fragrance", "text": "These two are here for the designers. Rei Kawakubo founded Comme des Garçons in Tokyo, and Issey Miyake released L'Eau d'Issey Pour Homme in 1994.", "picks": ["comme-des-garcons-wonderwood-eau-de-parfum", "issey-miyake-leau-dissey-pour-homme"]}
+      ],
+      "guides": ["japanese-tools-worth-owning", "coffee-gear-that-lasts"],
+      "share": ["kai-seki-magoroku-kitchen-shears", "seiko-prospex-alpinist-spb155", "toyo-st-350-steel-2-tier-tool-box", "snow-peak-ti-single-450-cup"]
+    },
+    {
+      "slug": "stainless-steel",
+      "filter": "stainless",
+      "label": "Stainless steel",
+      "title": "Stainless Steel Products Worth Buying: Cups, Knives, Coffee and Watches",
+      "h1": "Stainless steel that earns its keep",
+      "description": "Stainless steel picks chosen for quality: pint cups, insulated mugs, kitchen shears, coffee gear, pocket knives and watches, plus what 304, 18/8 and 316 mean.",
+      "intro": [
+        "Stainless steel doesn't chip like glass or crack like plastic, and bare steel has no coating to flake off. The chromium in it forms a thin layer on the surface that keeps rust away, and that layer repairs itself when it's scratched.",
+        "The numbers are simpler than they look. 18/8 means about 18 percent chromium and 8 percent nickel, and 304 is the common grade with that mix. 316 adds molybdenum, which helps against salt water and sweat, so it turns up in watch cases.",
+        "Stainless resists rust, but it isn't immune, so dry your blades after washing. And on some of these picks the whole thing is steel, while on others it's only the blade or the body."
+      ],
+      "groups": [
+        {"heading": "Cups and bottles", "text": "Steel pints for the table, and insulated ones for the car, the desk and the campsite.", "picks": ["greens-steel-stainless-steel-pint-cups-16-oz", "stanley-classic-legendary-camp-mug", "stanley-textured-everyday-tumbler-20-oz", "stanley-quick-flip-go-bottle-36-oz"]},
+        {"heading": "In the kitchen", "text": "Three sharp ones. Two are made in Japan, and the zester's blade is made in the USA.", "picks": ["kai-seki-magoroku-kitchen-shears", "benriner-no-64-mandoline-slicer", "microplane-premium-classic-zester"]},
+        {"heading": "Coffee", "text": "From a simple dripper to a machine that does nearly everything for you.", "picks": ["kalita-wave-185-stainless-dripper", "fellow-stagg-ekg-pro-electric-kettle", "ninja-luxe-cafe-premier-es601"]},
+        {"heading": "Knives and small tools", "text": "Things that live in a pocket, a drawer or on a key ring.", "picks": ["opinel-no-8-folding-knife-stainless", "leatherman-wave-plus", "olfa-svr-2-stainless-knife", "nite-ize-s-biner-slidelock-stainless-size-3", "green-bell-takumi-no-waza-nail-clipper-g-1205"]},
+        {"heading": "Watches", "text": "Two automatics on steel bracelets, one Swiss and one Japanese.", "picks": ["tissot-prx-powermatic-80", "seiko-prospex-alpinist-spb155"]}
+      ],
+      "guides": ["coffee-gear-that-lasts", "japanese-tools-worth-owning"],
+      "share": ["stanley-classic-legendary-camp-mug", "kai-seki-magoroku-kitchen-shears", "opinel-no-8-folding-knife-stainless", "tissot-prx-powermatic-80"]
+    },
+    {
+      "slug": "buy-it-forever",
+      "filter": "forever",
+      "label": "Buy it forever",
+      "title": "Buy It for Life Products: Kitchen, Tools and Everyday Carry",
+      "h1": "Things you only buy once",
+      "description": "Buy it for life picks: cast iron, one piece hammers, repairable lighters, pocket knives, moka pots and more, and what makes each one last.",
+      "intro": [
+        "Things that last usually have at least one of three things in their favor. Some have almost nothing to break: an Estwing hammer is one piece of steel, and an Opinel knife has five parts. Some let you replace what wears out, like the gasket in a Bialetti, the wire cutters on a Leatherman or the elastic on a Ridge wallet. And some come from a maker that stands behind them. Zippo repairs its lighters free for life, and Darn Tough replaces socks that wear through.",
+        "Forever is the goal, not a promise. Cast iron needs drying, maple needs oil and blades need sharpening. A little care is part of the deal."
+      ],
+      "groups": [
+        {"heading": "In the kitchen", "text": "Iron, maple, beech and steel. Look after them and they'll outlast the kitchen.", "picks": ["lodge-cast-iron-skillet-with-handle-holder", "john-boos-maple-cutting-board-20-x-15", "peugeot-paris-uselect-pepper-mill-9-inch", "kai-seki-magoroku-kitchen-shears", "benriner-no-64-mandoline-slicer", "greens-steel-stainless-steel-pint-cups-16-oz"]},
+        {"heading": "Coffee and drinks", "text": "No motors and nothing to plug in.", "picks": ["bialetti-moka-express-6-cup", "kalita-wave-185-stainless-dripper", "snow-peak-ti-single-450-cup", "stanley-classic-legendary-camp-mug", "stanley-textured-everyday-tumbler-20-oz"]},
+        {"heading": "Tools", "text": "From Germany, Illinois and Japan.", "picks": ["knipex-cobra-water-pump-pliers-10-in", "estwing-leather-grip-rip-hammer-20-oz", "toyo-st-350-steel-2-tier-tool-box", "engineer-pz-58-screw-removal-pliers", "olfa-svr-2-stainless-knife"]},
+        {"heading": "In your pocket", "text": "Small things with long histories, and one modern wallet.", "picks": ["zippo-brushed-chrome-lighter", "opinel-no-8-folding-knife-stainless", "leatherman-wave-plus", "fisher-space-pen-chrome-astronaut", "ridge-wallet"]},
+        {"heading": "Grooming and socks", "text": "Yes, socks. The guarantee is the reason they're here.", "picks": ["merkur-34c-heavy-duty-safety-razor", "green-bell-takumi-no-waza-nail-clipper-g-1205", "darn-tough-run-no-show-tab-socks-ultra-lightweight"]}
+      ],
+      "guides": ["everyday-objects-with-a-war-story", "coffee-gear-that-lasts"],
+      "share": ["estwing-leather-grip-rip-hammer-20-oz", "zippo-brushed-chrome-lighter", "lodge-cast-iron-skillet-with-handle-holder", "bialetti-moka-express-6-cup"]
+    },
+    {
+      "slug": "kitchen",
+      "filter": "kitchen",
+      "label": "Kitchen",
+      "title": "Kitchen Tools Worth Buying: Knives, Boards, Cast Iron and More",
+      "h1": "A kitchen that needs less",
+      "description": "Kitchen picks chosen for quality: a chef's knife, maple board, cast iron skillet, Swiss peeler, Japanese mandoline, rice cooker and pepper mill.",
+      "intro": [
+        "Most kitchen drawers fill up with gadgets that do one thing badly. This list goes the other way: plain tools that do their job well, most of them from makers with a long record.",
+        "If you're starting from nothing, start with a knife, a board and a pan. The Hoshanho is the budget pick, the John Boos board can be sanded and oiled back to life, and the Lodge can always be scrubbed and reseasoned. Add the peeler next. It weighs half an ounce and hardly takes up any room."
+      ],
+      "groups": [
+        {"heading": "Cutting", "text": "Keep the knife off glass and stone. A maple board is easier on the edge.", "picks": ["hoshanho-chefs-knife-8-inch", "john-boos-maple-cutting-board-20-x-15", "victorinox-rex-peeler", "kai-seki-magoroku-kitchen-shears", "benriner-no-64-mandoline-slicer"]},
+        {"heading": "Cooking", "text": "One needs no instructions, and the other does the thinking for you.", "picks": ["lodge-cast-iron-skillet-with-handle-holder", "zojirushi-neuro-fuzzy-rice-cooker-ns-zcc10"]},
+        {"heading": "Finishing and serving", "text": "Fresh pepper, lemon zest, and cups that won't break.", "picks": ["peugeot-paris-uselect-pepper-mill-9-inch", "microplane-premium-classic-zester", "greens-steel-stainless-steel-pint-cups-16-oz"]}
+      ],
+      "guides": ["coffee-gear-that-lasts", "japanese-tools-worth-owning"],
+      "share": ["lodge-cast-iron-skillet-with-handle-holder", "victorinox-rex-peeler", "john-boos-maple-cutting-board-20-x-15", "peugeot-paris-uselect-pepper-mill-9-inch"]
+    }
+  ]
+}
