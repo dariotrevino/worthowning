@@ -589,6 +589,26 @@
       "image": "images/bialetti-moka-express-6-cup.webp"
     },
     {
+      "brand": "Chemex",
+      "name": "Classic Coffeemaker, 6 Cup",
+      "slug": "chemex-classic-coffeemaker-6-cup",
+      "cat": "coffee",
+      "tags": [],
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0000YWF5E",
+      "image": "images/chemex-classic-6-cup.webp",
+      "why": [
+        "A pour over brewer and a carafe in one piece of glass, with a wood collar so you can hold it hot. It makes 30 ounces, which Chemex counts as six 5 ounce cups. The thick paper filters catch most of the oils and grit, so the coffee comes out very clean.",
+        "There are no moving parts and nothing to plug in. The glass is borosilicate, the same kind used in labs, and it can go in the dishwasher once you slip the collar off. It's still glass, so don't drop it, and it's made to use Chemex's own filters."
+      ],
+      "story": [
+        "The Chemex looks like lab equipment because it basically is. Peter Schlumbohm was a German chemist who moved to New York in 1936. In 1941 he took two things from his lab, a glass funnel and an Erlenmeyer flask, and joined them into one coffee maker. He added a groove to let the air out, a wood collar and a leather tie. He patented more than 300 inventions, and this is the one that lasted.",
+        "The timing helped. The US was heading into World War II, and metal was needed for the war. The Chemex was just glass, wood and leather. During the war, the Museum of Modern Art put it on display as an example of good design, and it's still in the museum's collection today.",
+        "After that it turned up everywhere. James Bond drinks his breakfast coffee from one in the novel From Russia, with Love. Doris Day pours from one in Pillow Talk, and there's one on The Mary Tyler Moore Show. In 1958, designers at the Illinois Institute of Technology picked it as one of the best designed products of modern times.",
+        "The Grassy family bought the company in 1980, and it's still based in Massachusetts. Each one is inspected, polished and tied by hand before it ships. The design has barely changed since 1941. It didn't need to."
+      ]
+    },
+    {
       "brand": "Engineer",
       "name": "PZ-58 Screw Removal Pliers",
       "slug": "engineer-pz-58-screw-removal-pliers",
