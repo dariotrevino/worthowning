@@ -410,6 +410,28 @@
       ]
     },
     {
+      "brand": "Estwing",
+      "name": "Leather Grip Rip Hammer, 20 oz",
+      "slug": "estwing-leather-grip-rip-hammer-20-oz",
+      "cat": "tools",
+      "tags": [
+        "forever"
+      ],
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0000224VA",
+      "image": "images/estwing-leather-rip-hammer-20oz.webp",
+      "why": [
+        "A hammer forged from one piece of steel, head and handle together, so the head can't work loose or fly off. It has a smooth face, a straight claw for prying boards apart, and a grip made of real leather. It's 13.5 inches long and made in Rockford, Illinois.",
+        "The 20 oz head is on the heavy side, good for framing and demolition. If you mostly hang pictures, the 12 or 16 oz version is easier to handle. And if you swing a hammer all day, Estwing's blue grip absorbs more shock than the leather does."
+      ],
+      "story": [
+        "Ernest Estwing was born on the Swedish island of Öland in 1885 and came to the United States at 16. He settled in Rockford, Illinois, and went to night school to learn English and the machinist's trade.",
+        "Hammers back then had a steel head stuck on a wooden handle. Heads came loose and handles broke. Working in his basement, Ernest forged the whole thing from a single piece of steel, and in 1923 he started a company to sell it. Estwing says it was the first to make a hammer that way.",
+        "The first ones had slats of wood on each side of the handle. The leather grip came in the 1930s, in the middle of the Great Depression, and it's been in the lineup ever since. During World War II, when steel was rationed, the government let Estwing keep making tools for the war effort.",
+        "The company also makes rock picks for geologists, and says Neil Armstrong used one while training for the moon. In 2005 an Estwing hammer joined the Smithsonian's collection at the National Museum of American History. Ernest lived to 97. The hammers still come from Rockford."
+      ]
+    },
+    {
       "brand": "Lodge",
       "name": "Cast Iron Skillet with Handle Holder",
       "slug": "lodge-cast-iron-skillet-with-handle-holder",
@@ -780,6 +802,26 @@
         "It does just as well with parmesan, garlic, ginger and nutmeg. Rinse it right after use, or put it in the dishwasher."
       ],
       "image": "images/microplane-classic-zester.webp"
+    },
+    {
+      "brand": "Victorinox",
+      "name": "REX Peeler",
+      "slug": "victorinox-rex-peeler",
+      "cat": "kitchen",
+      "tags": [],
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B09GYQX2W2",
+      "image": "images/victorinox-rex-peeler.webp",
+      "why": [
+        "The Swiss peeler home cooks have used since 1947. It's a bent strip of aluminum with a sharp steel blade that pivots to follow the food, plus a small loop on the side for digging out potato eyes. It weighs half an ounce.",
+        "There's almost nothing to it, which is the point. It's made in Switzerland and covered by Victorinox's lifetime warranty. Wash it by hand, because the dishwasher dulls the aluminum."
+      ],
+      "story": [
+        "Alfred Neweczerzal was born in Davos, Switzerland, in 1899. He sold goods at markets and invented kitchen gadgets on the side. The story goes that he got stuck peeling potatoes during his military service and decided there had to be a better way. His grandson was less sure. He guessed that Alfred saw the blade in America and came up with his own handle.",
+        "Either way, he patented the Rex in 1947, and the design has barely changed since. The handle is a strip of aluminum about half an inch wide, bent into a U, with a dip on each side for your thumb and finger. It's cheap to make and comfortable to hold.",
+        "For three generations the family made it in a small factory near Zurich. In 2006 only ten people worked there, and they turned out more than a million a year. By then over 60 million had been sold around the world. The Rex even got its own Swiss postage stamp, and a gold plated version for its 50th birthday.",
+        "In 2020 the company was sold to Victorinox, the maker of the Swiss Army Knife. Production moved to Delémont, still in Switzerland, and the Victorinox shield is now pressed into the handle. It's the same peeler."
+      ]
     },
     {
       "brand": "Peugeot",
