@@ -136,6 +136,28 @@
       ]
     },
     {
+      "brand": "Merkur",
+      "name": "34C Heavy Duty Safety Razor",
+      "slug": "merkur-34c-heavy-duty-safety-razor",
+      "cat": "grooming",
+      "tags": [
+        "forever"
+      ],
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B002A8JO1Q",
+      "image": "images/merkur-34c-safety-razor.webp",
+      "why": [
+        "A short, heavy safety razor made in Solingen, Germany, with a thick knurled brass handle. It weighs 78 grams, so the weight does the work and you barely press.",
+        "It takes any standard double edge blade, so you replace a thin strip of steel instead of a plastic cartridge. This is the bright chrome version with a closed comb, the milder style that most people start with."
+      ],
+      "story": [
+        "Shaving used to mean a straight razor and a leather strap. Even the early safety razors of the 1870s used forged blades that had to be sharpened again and again. In 1895 King Gillette, a traveling salesman in Boston, stood there with a dull razor and pictured a blade so thin and cheap you could throw it away. Engineers at MIT told him it couldn't be done. It took years and an MIT trained engineer named William Nickerson to prove them wrong, and the patent came in November 1904.",
+        "Then came the war. In 1918 alone the US military bought 3.5 million Gillette razors for its troops, and soldiers came home used to shaving themselves with a fresh blade.",
+        "Merkur was already at it in Germany. Emil Hermes started the company in 1896 in Solingen, a town known for its blades. He wanted to call it Hermes, which was both his own name and a Greek god's, but another cutlery company already had it. So he used the Roman version of the same god: Mercury, or Merkur in German. Its first razor held a small wedge of a blade you still had to sharpen. Double edge blades followed early in the 1900s, and the company still makes razors in Solingen today.",
+        "It lasts because there is so little to it. The 34C is two pieces: the cap, and the handle with its base. There is no hinge, no spring and no cartridge that can be discontinued. The honest limit is that it isn't stainless. The head is a zinc alloy under chrome plating, so rinse it and dry it after each shave. Merkur says that with basic care it lasts decades."
+      ]
+    },
+    {
       "brand": "Zippo",
       "name": "Brushed Chrome Lighter",
       "slug": "zippo-brushed-chrome-lighter",
