@@ -5,6 +5,7 @@ Edit products.json to add, remove or change picks, then run this again.
 
 Writes:
   index.html                 home page with the grid
+  guides/<slug>/index.html   one page per guide in guides.json
   picks/<slug>/index.html    one page per pick (plus a redirect for each "old_slugs" entry)
   sitemap.xml, robots.txt
 
@@ -18,6 +19,10 @@ from its own API, so do not type them in by hand.
 Optional per pick: "old_slugs" (list of past slugs to redirect here), "button"
 (replaces the "View at <store>" text) and "story" (a list of paragraphs on the
 history of the product, shown under the buy button as "The story").
+
+Guides live in guides.json. Each one lists picks by slug with its own text, so a
+guide always uses the same photo and store link as the pick page. The build stops
+if a guide names a slug that isn't on the site.
 """
 import datetime, html, json, os, re, shutil
 
@@ -27,6 +32,8 @@ data = json.load(open("products.json", encoding="utf-8"))
 CSS = open("src/style.css", encoding="utf-8").read()
 HOME = open("src/page.html", encoding="utf-8").read()
 PRODUCT = open("src/product.html", encoding="utf-8").read()
+GUIDE = open("src/guide.html", encoding="utf-8").read()
+guides = json.load(open("guides.json", encoding="utf-8"))["guides"]
 TAG = data.get("amazon_tag", "")
 cats = {c["id"]: c["label"] for c in data["categories"]}
 tags = {t["id"]: t["label"] for t in data["tags"]}
@@ -88,6 +95,16 @@ def page_url(p):
 def has_copy(p):
     return any((s or "").strip() for s in p.get("why", []))
 
+def guide_url(g):
+    return "/guides/%s/" % g["slug"]
+
+def buy_button(p):
+    url, rel, paid = store_link(p)
+    return ('<a class="btn" href="%s" rel="%s">%s'
+            '<svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2 8 8 2M3.2 2H8v4.8" '
+            'fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>') % (
+        e(url), rel, e(p.get("button") or "View at " + p["store"]))
+
 def json_ld(obj):
     return '<script type="application/ld+json">%s</script>' % (
         json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
@@ -125,6 +142,20 @@ for p in products:
             raise SystemExit("Bad or reused old slug %r" % old)
         seen.add(old)
 live = [p for p in products if not p.get("pending")]
+by_slug = {p["slug"]: p for p in live}
+for g in guides:
+    if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", g["slug"]):
+        raise SystemExit("Bad guide slug %r" % g["slug"])
+    listed = [it["slug"] for it in g["items"]]
+    for s in listed + [r["slug"] for r in g["table"]["rows"]]:
+        if s not in by_slug or s not in listed:
+            raise SystemExit("Guide %r names %r, which isn't a live pick in that guide" % (g["slug"], s))
+
+def guide_list(gs, heading, hid, cls="guides"):
+    return ('<section class="%s" id="%s" aria-labelledby="%s-h"><h2 id="%s-h">%s</h2><ul>%s</ul></section>') % (
+        cls, hid, hid, hid, e(heading), "".join(
+            '<li><a href="%s"><span class="g-title">%s</span><span class="g-text">%s</span></a></li>' % (
+                guide_url(g), e(g["h1"]), e(g["card"])) for g in gs))
 
 
 # ---------- home page ----------
@@ -175,6 +206,7 @@ FOOTER = (
 home = HOME
 for k, v in {
     "{{CSS}}": CSS,
+    "{{GUIDES}}": guide_list(guides, "Guides", "guides"),
     "{{TABS}}": "".join(tabs),
     "{{GRID}}": "\n      " + "\n      ".join(items) + "\n    ",
     "{{FOOTER}}": FOOTER,
@@ -226,10 +258,7 @@ for p in live:
 
     buy = ""
     if url:
-        buy = ('<div class="buy"><a class="btn" href="%s" rel="%s">%s'
-               '<svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2 8 8 2M3.2 2H8v4.8" '
-               'fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a></div>') % (
-            e(url), rel, e(p.get("button") or "View at " + p["store"]))
+        buy = '<div class="buy">%s</div>' % buy_button(p)
         note = []
         if paid:
             note.append("I may earn a commission if you buy through this link, at no extra cost to you.")
@@ -259,6 +288,13 @@ for p in live:
     if not p.get("image"):
         del schema["@graph"][0]["primaryImageOfPage"]
 
+    seen_in = [g for g in guides if any(it["slug"] == p["slug"] for it in g["items"])]
+    in_guides = ""
+    if seen_in:
+        in_guides = '<p class="in-guides">In the guide%s: %s</p>' % (
+            "s" if len(seen_in) > 1 else "",
+            ", ".join('<a href="%s">%s</a>' % (guide_url(g), e(g["h1"])) for g in seen_in))
+
     out = PRODUCT
     for k, v in {
         "{{TITLE}}": e("%s %s · Worth Owning" % (p["brand"], p["name"])),
@@ -278,6 +314,7 @@ for p in live:
         "{{WHY}}": why,
         "{{BUY}}": buy,
         "{{STORY}}": story,
+        "{{IN_GUIDES}}": in_guides,
         "{{MORE}}": more_html,
         "{{FOOTER}}": FOOTER,
     }.items():
@@ -298,10 +335,86 @@ for p in live:
             '<body><p>This pick moved to <a href="%s">a new page</a>.</p></body></html>\n' % (to, page_url(p), page_url(p)))
 
 
+# ---------- guides ----------
+
+def paras(items):
+    return "".join("<p>%s</p>" % e(s) for s in items)
+
+def nice_date(iso):
+    d = datetime.date.fromisoformat(iso)
+    return "%s %d, %d" % (d.strftime("%B"), d.day, d.year)
+
+if os.path.isdir("guides"):
+    shutil.rmtree("guides")
+
+for g in guides:
+    full_url = SITE.rstrip("/") + guide_url(g)
+    picks = [(it, by_slug[it["slug"]]) for it in g["items"]]
+    table = "<table><thead><tr>%s</tr></thead><tbody>%s</tbody></table>" % (
+        "".join('<th scope="col">%s</th>' % e(h) for h in g["table"]["head"]),
+        "".join('<tr><th scope="row"><a href="#%s">%s</a></th>%s</tr>' % (
+            e(r["slug"]), e(r["cells"][0]), "".join("<td>%s</td>" % e(c) for c in r["cells"][1:]))
+            for r in g["table"]["rows"]))
+    items = "".join(
+        '<section class="g-item" id="%s"><a class="g-art" href="%s">%s</a><div>'
+        '<h2>%s</h2><p class="meta">%s</p><div class="why">%s</div>'
+        '<div class="buy">%s<a class="g-more" href="%s">%s</a></div></div></section>' % (
+            e(p["slug"]), page_url(p), art(p, lazy=i > 0), e(it["heading"]),
+            e(p["brand"] + " " + p["name"]), paras(it["text"]), buy_button(p), page_url(p),
+            "Read the full story" if p.get("story") else "More about this pick")
+        for i, (it, p) in enumerate(picks))
+    note = "I may earn a commission if you buy through the links on this page, at no extra cost to you."
+    if TAG and any(is_amazon(p.get("url")) for _, p in picks):
+        note += " As an Amazon Associate I earn from qualifying purchases."
+    sources = ", ".join('<a href="%s" rel="noopener">%s</a>' % (e(s["url"]), e(s["name"])) for s in g.get("sources", []))
+    schema = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Article", "@id": full_url + "#article", "headline": g["h1"], "description": g["description"],
+         "url": full_url, "mainEntityOfPage": full_url, "image": SITE + "og-image.png", "inLanguage": "en-US",
+         "datePublished": g["published"], "dateModified": g["updated"],
+         "author": {"@id": SITE + "#org"},
+         "publisher": {"@type": "Organization", "@id": SITE + "#org", "name": "Worth Owning", "url": SITE,
+                       "logo": SITE + "logo.png"},
+         "isPartOf": {"@id": SITE + "#website"}},
+        {"@type": "ItemList", "numberOfItems": len(picks), "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "name": p["brand"] + " " + p["name"],
+             "url": SITE.rstrip("/") + page_url(p)} for i, (_, p) in enumerate(picks)]},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Worth Owning", "item": SITE},
+            {"@type": "ListItem", "position": 2, "name": g["h1"], "item": full_url}]},
+    ]}
+    out = GUIDE
+    for k, v in {
+        "{{TITLE}}": e(g["title"] + " · Worth Owning"),
+        "{{OG_TITLE}}": e(g["title"]),
+        "{{DESCRIPTION}}": e(g["description"]),
+        "{{URL}}": full_url,
+        "{{OG_IMAGE}}": SITE + "og-image.png",
+        "{{SCHEMA}}": json_ld(schema),
+        "{{ANALYTICS}}": analytics(),
+        "{{CSS}}": CSS,
+        "{{CRUMBS}}": '<a href="/">Worth Owning</a> / <a href="/#guides">Guides</a> / <span aria-current="page">%s</span>' % e(g["label"]),
+        "{{H1}}": e(g["h1"]),
+        "{{META}}": '%d picks · Updated <time datetime="%s">%s</time>' % (len(picks), g["updated"], nice_date(g["updated"])),
+        "{{NOTE}}": note,
+        "{{INTRO}}": paras(g["intro"]),
+        "{{TABLE_TITLE}}": e(g["table_title"]),
+        "{{TABLE}}": table,
+        "{{ITEMS}}": items,
+        "{{OUTRO_TITLE}}": e(g["outro_title"]),
+        "{{OUTRO}}": paras(g["outro"]),
+        "{{SOURCES}}": '<p class="sources">Sources: %s.</p>' % sources if sources else "",
+        "{{MORE}}": guide_list([q for q in guides if q is not g], "More guides", "more-guides"),
+        "{{FOOTER}}": FOOTER,
+    }.items():
+        out = out.replace(k, v)
+    os.makedirs("guides/" + g["slug"], exist_ok=True)
+    open("guides/%s/index.html" % g["slug"], "w", encoding="utf-8").write(out)
+
+
 # ---------- sitemap and robots ----------
 
 today = datetime.date.today().isoformat()
-urls = [SITE] + [SITE.rstrip("/") + page_url(p) for p in live if has_copy(p)]
+urls = [SITE] + [SITE.rstrip("/") + guide_url(g) for g in guides] + [SITE.rstrip("/") + page_url(p) for p in live if has_copy(p)]
 open("sitemap.xml", "w", encoding="utf-8").write(
     '<?xml version="1.0" encoding="UTF-8"?>\n'
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -311,5 +424,5 @@ open("robots.txt", "w", encoding="utf-8").write(
     "User-agent: *\nAllow: /\n\nSitemap: %ssitemap.xml\n" % SITE)
 
 written = sum(1 for p in live if has_copy(p))
-print("Built index.html and %d pick pages (%d with copy, %d waiting on copy and set to noindex)"
-      % (len(live), written, len(live) - written))
+print("Built index.html, %d guides and %d pick pages (%d with copy, %d waiting on copy and set to noindex)"
+      % (len(guides), len(live), written, len(live) - written))

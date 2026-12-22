@@ -1,0 +1,439 @@
+{
+  "guides": [
+    {
+      "slug": "japanese-tools-worth-owning",
+      "label": "Japanese tools",
+      "title": "7 Japanese Tools Worth Owning",
+      "h1": "Japanese tools worth owning",
+      "card": "Seven practical, mostly metal tools, from a nail clipper made in a sword town to pliers for stripped screws.",
+      "description": "Seven Japanese tools worth owning: a Seki nail clipper, take apart kitchen shears, a Benriner mandoline, the Olfa knife, screw pliers and more.",
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "intro": [
+        "Seki, a small city in Gifu Prefecture, has been making blades for about 800 years. It started with swords, and samurai sought them out because they were said to not break, not bend and cut well. Today around 300 cutlery businesses work there, and the city is ranked with Solingen in Germany and Sheffield in England as one of the world's three great blade towns.",
+        "That's part of why Japanese tools have the reputation they do. These seven are the ones on this site that earn it. They're practical, mostly metal, and made to be used, not displayed."
+      ],
+      "table_title": "At a glance",
+      "table": {
+        "head": [
+          "Tool",
+          "Good for",
+          "Made of"
+        ],
+        "rows": [
+          {
+            "slug": "green-bell-takumi-no-waza-nail-clipper-g-1205",
+            "cells": [
+              "Green Bell clipper",
+              "Fingernails",
+              "Stainless edges, zinc alloy lever"
+            ]
+          },
+          {
+            "slug": "kai-seki-magoroku-kitchen-shears",
+            "cells": [
+              "Kai shears",
+              "Herbs, chicken, packaging",
+              "All stainless steel"
+            ]
+          },
+          {
+            "slug": "benriner-no-64-mandoline-slicer",
+            "cells": [
+              "Benriner No. 64",
+              "Thin, even slices",
+              "Stainless steel blades"
+            ]
+          },
+          {
+            "slug": "olfa-svr-2-stainless-knife",
+            "cells": [
+              "Olfa SVR-2",
+              "Boxes and paper",
+              "Stainless handle, snap off blade"
+            ]
+          },
+          {
+            "slug": "engineer-pz-58-screw-removal-pliers",
+            "cells": [
+              "Engineer PZ-58",
+              "Stripped screws",
+              "Hardened carbon steel"
+            ]
+          },
+          {
+            "slug": "toyo-st-350-steel-2-tier-tool-box",
+            "cells": [
+              "Toyo ST-350",
+              "Storing all of it",
+              "Epoxy finished steel"
+            ]
+          },
+          {
+            "slug": "kalita-wave-185-stainless-dripper",
+            "cells": [
+              "Kalita Wave 185",
+              "Pour over coffee",
+              "Stainless steel"
+            ]
+          }
+        ]
+      },
+      "items": [
+        {
+          "slug": "green-bell-takumi-no-waza-nail-clipper-g-1205",
+          "heading": "The nail clipper from a sword town",
+          "text": [
+            "This is the easiest way to understand Seki. It's a tool everyone already owns a bad version of, made in a place that has spent centuries thinking about edges. The jaws are stainless steel and sharpened twice, so it's made for a clean cut.",
+            "It's also the best gift on this page. Almost nobody buys themselves a good nail clipper."
+          ]
+        },
+        {
+          "slug": "kai-seki-magoroku-kitchen-shears",
+          "heading": "Kitchen shears that come apart",
+          "text": [
+            "The Seki Magoroku name comes from Magoroku Kanemoto, one of Seki's most famous swordsmiths. Kai uses it on kitchen knives, clippers and these shears.",
+            "The reason to pick them over the pair in your knife block is the hinge. The two halves separate, so you can wash the one spot where raw chicken hides. They're steel all the way through, with no plastic grip to crack."
+          ]
+        },
+        {
+          "slug": "benriner-no-64-mandoline-slicer",
+          "heading": "The slicer that started as a carpenter's plane",
+          "text": [
+            "In 1934, restaurants near Benriner's founder were short on staff. He took the idea of a woodworking plane and turned it into a tool for shredding daikon radish. That's still what a mandoline is: a plane for vegetables.",
+            "The No. 64 is the version Benriner says professionals prefer. The bed moves up and down evenly, so a slice comes out the same thickness on both sides. Use it for potatoes, onions, cucumbers and cabbage. Use the finger guard every single time."
+          ]
+        },
+        {
+          "slug": "olfa-svr-2-stainless-knife",
+          "heading": "The knife inspired by a chocolate bar",
+          "text": [
+            "In 1956, Yoshio Okada was working at a printing company in Osaka, where people cut paper with bare razor blades and threw them out when the tip went dull. He'd seen shoemakers snap pieces of glass to get a fresh edge. He also remembered the chocolate bars American soldiers carried after the war, scored so you could break off a piece. He put the two together and scored a blade.",
+            "Big manufacturers turned him down, because a blade that breaks sounded like a bad blade. So he paid for the first 3,000 himself and fixed them one by one with pliers and files. The 59 degree angle he settled on is now the standard for snap off blades everywhere. The company name, Olfa, comes from the Japanese for breaking a blade. The SVR-2 is the slim stainless version."
+          ]
+        },
+        {
+          "slug": "engineer-pz-58-screw-removal-pliers",
+          "heading": "The pliers for the screw that won't move",
+          "text": [
+            "Engineer is an Osaka company, founded in 1948, that mostly makes tools for professionals. In Japan this line is called Neji-saurus. Neji means screw, and the rest is a dinosaur, because of the bite.",
+            "The jaws have vertical grooves, so they grip a round screw head from the outside and turn it. You won't need them often. The day you strip a screw, nothing else in the drawer will do. They're carbon steel, not stainless, so keep them dry."
+          ]
+        },
+        {
+          "slug": "toyo-st-350-steel-2-tier-tool-box",
+          "heading": "The toolbox to keep everything in",
+          "text": [
+            "Toyo Steel made the world's first seamless steel toolbox in Osaka in 1969. This one opens like an old tackle box, with two trays that swing out on steel arms.",
+            "It's a good looking box, and it works just as well for paint, sewing or bonsai gear. Steel is heavier than plastic, so think of it as a box that lives in one place."
+          ]
+        },
+        {
+          "slug": "kalita-wave-185-stainless-dripper",
+          "heading": "The coffee dripper that's hard to mess up",
+          "text": [
+            "Kalita started in Tokyo in 1958. The Wave has a flat bottom and three small holes, so the water drains at a steady pace even if your pour is sloppy. That makes it more forgiving than a cone.",
+            "The stainless version is the one to get, because glass and ceramic can crack. The catch is that it needs Kalita's own wavy filters."
+          ]
+        }
+      ],
+      "outro_title": "Which one to buy first",
+      "outro": [
+        "Start with the nail clipper or the Olfa knife. They're the two you'll use every week, and the easiest way to see what the fuss is about.",
+        "If you cook, get the shears next, then the Benriner. The pliers and the toolbox are for people who already fix things."
+      ],
+      "sources": [
+        {
+          "name": "Nippon.com on Seki's swordsmiths",
+          "url": "https://www.nippon.com/en/guide-to-japan/gu900239/"
+        },
+        {
+          "name": "Olfa: birth of the snap off cutter",
+          "url": "https://www.olfa.co.jp/en/birth_of_olfa_cutter.html"
+        },
+        {
+          "name": "Osaka Takumi on Engineer Inc.",
+          "url": "https://m-osaka.com/en/takumi/3033"
+        }
+      ]
+    },
+    {
+      "slug": "coffee-gear-that-lasts",
+      "label": "Coffee gear",
+      "title": "Coffee Gear That Lasts: 5 Picks With Almost Nothing to Break",
+      "h1": "Coffee gear that lasts",
+      "card": "Three brewers and two cups with no motors, pods or screens, and how to choose between them.",
+      "description": "Coffee gear that lasts: how the Bialetti Moka Express, Chemex and Kalita Wave compare, what wears out on each one, and two cups that can take a beating.",
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "intro": [
+        "Most coffee makers die because of the parts that aren't about coffee: the pump, the heater, the screen, the little plastic tank. Take those away and you're left with a pot, some hot water and gravity.",
+        "Everything here works that way. Nothing plugs in. Each one has either no parts that wear out, or one cheap part you can replace."
+      ],
+      "table_title": "Which brewer fits you",
+      "table": {
+        "head": [
+          "Brewer",
+          "Makes",
+          "What it needs"
+        ],
+        "rows": [
+          {
+            "slug": "bialetti-moka-express-6-cup",
+            "cells": [
+              "Bialetti Moka Express",
+              "About 9 oz, strong",
+              "A stove, and a new gasket now and then"
+            ]
+          },
+          {
+            "slug": "kalita-wave-185-stainless-dripper",
+            "cells": [
+              "Kalita Wave 185",
+              "2 to 4 cups, balanced",
+              "A kettle and Kalita filters"
+            ]
+          },
+          {
+            "slug": "chemex-classic-coffeemaker-6-cup",
+            "cells": [
+              "Chemex, 6 cup",
+              "30 oz, very clean",
+              "A kettle, Chemex filters and careful hands"
+            ]
+          }
+        ]
+      },
+      "items": [
+        {
+          "slug": "bialetti-moka-express-6-cup",
+          "heading": "If you like it strong: Bialetti Moka Express",
+          "text": [
+            "This is the one that comes closest to espresso without a machine. It isn't true espresso, but it's thick, dark and good with milk. Fill the bottom with water, the basket with coffee, and put it on the stove.",
+            "It's also the cheapest to run, because there are no paper filters to buy. The rubber gasket is the only part that really wears, and it can be swapped. Two things to know: it's aluminum, so keep it out of the dishwasher, and it won't work on induction without an adapter plate."
+          ]
+        },
+        {
+          "slug": "kalita-wave-185-stainless-dripper",
+          "heading": "If you want it easy: Kalita Wave 185",
+          "text": [
+            "Pour over has a reputation for being fussy. The Wave is the answer to that. The flat bottom keeps the coffee bed even, so you get a good cup without perfect technique.",
+            "It's a stainless steel dripper with no moving parts, which makes it the hardest brewer here to kill. It won't crack if you drop it, and it can go in the dishwasher. The filters are the only thing you'll ever buy again."
+          ]
+        },
+        {
+          "slug": "chemex-classic-coffeemaker-6-cup",
+          "heading": "If you're making it for people: Chemex",
+          "text": [
+            "The Chemex brews enough for a table and doubles as the pitcher. The thick filters hold back most of the oils, so the coffee tastes lighter and cleaner than the other two.",
+            "Here's the honest part. It's on this page because the design hasn't needed to change since 1941, not because it's tough. It's glass. If your kitchen has a tile floor and small kids, get the Kalita."
+          ]
+        },
+        {
+          "slug": "snow-peak-ti-single-450-cup",
+          "heading": "The cup you can put on a stove: Snow Peak Ti-Single",
+          "text": [
+            "It's a single layer of titanium, so you can heat water right in it. It doesn't rust and it doesn't add a metal taste to your coffee.",
+            "Single wall also means coffee cools faster in it and the cup itself gets hot. It's made for camping and small desks, not for keeping a drink warm all morning."
+          ]
+        },
+        {
+          "slug": "stanley-classic-legendary-camp-mug",
+          "heading": "The mug that keeps it warm: Stanley Camp Mug",
+          "text": [
+            "This does the opposite job. Two walls of stainless steel with a vacuum between them keep coffee hot for about an hour and a half, by Stanley's numbers, and the outside stays comfortable to hold.",
+            "It holds 12 ounces and fits under most single cup machines. Stanley backs it with a lifetime warranty."
+          ]
+        }
+      ],
+      "outro_title": "What about the machines on this site",
+      "outro": [
+        "The Fellow Stagg kettle and the Ninja Luxe Café are both on the main list, and they're good at what they do. They're not on this page because they have electronics inside. Fellow covers the kettle for two years, or three if you register it. The Moka pot design has been going since 1933.",
+        "If you want one setup that should outlast everything else in the kitchen, it's the Kalita dripper and a plain stovetop kettle."
+      ],
+      "sources": [
+        {
+          "name": "Bialetti's history, Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/storia-bialetti-boom-moka-bilanci-rosso-AEXsSNXG"
+        },
+        {
+          "name": "Chemex timeline",
+          "url": "https://chemexcoffeemaker.com/chemex-timeline"
+        }
+      ]
+    },
+    {
+      "slug": "everyday-objects-with-a-war-story",
+      "label": "War stories",
+      "title": "7 Everyday Objects With a War Story",
+      "h1": "Everyday objects with a war story",
+      "card": "A razor, a coffee pot, a lighter and four more things that war created, saved or made famous.",
+      "description": "Seven everyday objects shaped by war, from the safety razor and the Zippo to the Moka pot, the Chemex and the pen that both sides of the Cold War bought.",
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "intro": [
+        "War changes what gets made. Metal disappears, factories switch over, and millions of people get handed the same object at the same time. Some of those objects never went away.",
+        "These seven are still sold today, and most have barely changed. They're in order, from World War I to the Cold War."
+      ],
+      "table_title": "The short version",
+      "table": {
+        "head": [
+          "Object",
+          "When",
+          "What happened"
+        ],
+        "rows": [
+          {
+            "slug": "merkur-34c-heavy-duty-safety-razor",
+            "cells": [
+              "Safety razor",
+              "1918",
+              "The US military bought 3.5 million in a year"
+            ]
+          },
+          {
+            "slug": "chemex-classic-coffeemaker-6-cup",
+            "cells": [
+              "Chemex",
+              "1941",
+              "It needed almost no metal"
+            ]
+          },
+          {
+            "slug": "zippo-brushed-chrome-lighter",
+            "cells": [
+              "Zippo",
+              "1940s",
+              "Every lighter went to the military"
+            ]
+          },
+          {
+            "slug": "estwing-leather-grip-rip-hammer-20-oz",
+            "cells": [
+              "Estwing hammer",
+              "1940s",
+              "Kept in production when steel was rationed"
+            ]
+          },
+          {
+            "slug": "bialetti-moka-express-6-cup",
+            "cells": [
+              "Moka pot",
+              "1946",
+              "A son came home and bet everything on it"
+            ]
+          },
+          {
+            "slug": "olfa-svr-2-stainless-knife",
+            "cells": [
+              "Snap off knife",
+              "1956",
+              "Inspired by soldiers' chocolate bars"
+            ]
+          },
+          {
+            "slug": "fisher-space-pen-chrome-astronaut",
+            "cells": [
+              "Space Pen",
+              "1969",
+              "The Soviets bought it too"
+            ]
+          }
+        ]
+      },
+      "items": [
+        {
+          "slug": "merkur-34c-heavy-duty-safety-razor",
+          "heading": "1918: the safety razor",
+          "text": [
+            "Before the safety razor caught on, shaving meant a straight razor and a leather strap. Then the US military bought 3.5 million Gillette razors in 1918 alone, and soldiers came home in the habit of shaving themselves with a blade they could throw away.",
+            "Gillette won the war for shaving, but the style of razor lived on elsewhere too. Merkur has been in Solingen, Germany, since 1896 and still makes this kind of razor there. The 34C takes the same type of double edge blade that made the format famous."
+          ]
+        },
+        {
+          "slug": "chemex-classic-coffeemaker-6-cup",
+          "heading": "1941: the Chemex",
+          "text": [
+            "Peter Schlumbohm, a German chemist living in New York, came up with a coffee maker in 1941 that used glass, wood and a leather tie. By the end of that year the US was at war, and metal was needed for the fight.",
+            "It was the right object at the right moment. The Museum of Modern Art showed it during the war as an example of good design, and it's still in the collection."
+          ]
+        },
+        {
+          "slug": "zippo-brushed-chrome-lighter",
+          "heading": "1940s: the Zippo",
+          "text": [
+            "When the US entered World War II, civilians stopped being able to buy a Zippo. All of them went to the military. Brass was needed elsewhere, so the wartime ones were steel, painted black and baked until the paint crackled.",
+            "The war reporter Ernie Pyle handed them out to troops overseas. In 1945 alone, Zippo made three million of them. The brushed chrome finish on this one goes back to 1933."
+          ]
+        },
+        {
+          "slug": "estwing-leather-grip-rip-hammer-20-oz",
+          "heading": "1940s: the Estwing hammer",
+          "text": [
+            "Steel was rationed during the war, and plenty of everyday goods lost out. The government let Estwing keep making tools because the war effort needed them.",
+            "The leather handle dates from the decade before, in the middle of the Depression. The hammer is still forged as one piece in Rockford, Illinois, so there's no joint between the head and the handle to come loose."
+          ]
+        },
+        {
+          "slug": "bialetti-moka-express-6-cup",
+          "heading": "1946: the Moka pot",
+          "text": [
+            "Alfonso Bialetti invented the Moka Express in 1933, but for years it was a small trade sold at local markets. His son Renato spent part of the war in a German prison camp. He came back, took over the shop in 1946 and bet the whole business on the coffee pot.",
+            "As Italy rebuilt, the pot went into kitchens all over the country. When Renato died in 2016, his ashes were placed in a large replica of it."
+          ]
+        },
+        {
+          "slug": "olfa-svr-2-stainless-knife",
+          "heading": "1956: the snap off knife",
+          "text": [
+            "Yoshio Okada grew up in Osaka and was a teenager when the war ended. He remembered the chocolate bars American soldiers carried, with lines so you could break off a square. Years later, working at a printing company, he used the same idea on a blade. When the tip goes dull, snap it and keep going.",
+            "Nobody would make it for him, so he had 3,000 made and corrected each one by hand. His company became Olfa, and snap off knives around the world still use the blade angle he chose."
+          ]
+        },
+        {
+          "slug": "fisher-space-pen-chrome-astronaut",
+          "heading": "1969: the Space Pen",
+          "text": [
+            "You've probably heard this one: NASA spent millions on a pen that writes in space, and the Soviets used a pencil. It's a good joke and it isn't true.",
+            "Both sides started with pencils. Pencil tips break off and float around, which is bad news near electronics. Paul Fisher developed a pressurized pen with his own company's money, and NASA tested it and flew it on Apollo 7 in 1968. The Soviet Union ordered 100 pens and 1,000 cartridges the next year. In the middle of the Cold War, both sides were writing with the same pen from the same American company. This is that model, the AG7."
+          ]
+        }
+      ],
+      "outro_title": "Why these lasted",
+      "outro": [
+        "The pattern is hard to miss. Almost all of them are simple, metal and easy to fix or refill.",
+        "Each one has its own page on this site, and most have a longer version of the story."
+      ],
+      "sources": [
+        {
+          "name": "Mass Moments on King Gillette",
+          "url": "https://www.massmoments.org/moment-details/king-gillette-patents-safety-razor.html"
+        },
+        {
+          "name": "Zippo: 90 years",
+          "url": "https://www.zippo.com/pages/90-years"
+        },
+        {
+          "name": "MIT Lemelson on Peter Schlumbohm",
+          "url": "https://lemelson.mit.edu/resources/peter-schlumbohm"
+        },
+        {
+          "name": "Renato Bialetti, AGI",
+          "url": "https://www.agi.it/international/2016/02/16/news/bialettis_ashes_collected_in_his_iconic_moka_pot-528891"
+        },
+        {
+          "name": "Olfa: birth of the snap off cutter",
+          "url": "https://www.olfa.co.jp/en/birth_of_olfa_cutter.html"
+        },
+        {
+          "name": "NASA on the Space Pen",
+          "url": "https://spinoff.nasa.gov/space-pens"
+        },
+        {
+          "name": "Scientific American on the pencil myth",
+          "url": "https://www.scientificamerican.com/article/fact-or-fiction-nasa-spen/"
+        }
+      ]
+    }
+  ]
+}
