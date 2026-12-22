@@ -19,10 +19,10 @@
     }
   ],
   "newest": [
+    "victorinox-spartan-swiss-army-knife",
     "merkur-34c-heavy-duty-safety-razor",
     "estwing-leather-grip-rip-hammer-20-oz",
-    "victorinox-rex-peeler",
-    "chemex-classic-coffeemaker-6-cup"
+    "victorinox-rex-peeler"
   ],
   "categories": [
     {
@@ -280,6 +280,29 @@
         "Stanley used what he'd learned from his transformer work to put a vacuum between two walls of steel instead. His patent was issued in 1913. The company says the story goes that he just wanted his coffee to stay hot while he worked.",
         "There's a popular claim that the bottle was invented for World War II pilots. It wasn't, since the patent came decades earlier. But it did go to war. B-17 bombers carried Stanley bottles in a rack behind the co-pilot, mounted upside down, on missions that could last ten hours at 30 to 50 below zero.",
         "This mug works on the same idea as that 1913 bottle: two walls of steel with a vacuum between them, and no glass to break."
+      ]
+    },
+    {
+      "brand": "Victorinox",
+      "name": "Spartan Swiss Army Knife, Red",
+      "slug": "victorinox-spartan-swiss-army-knife",
+      "cat": "carry",
+      "tags": [
+        "forever",
+        "stainless"
+      ],
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0001P15CG",
+      "image": "images/victorinox-spartan-red.webp",
+      "why": [
+        "The classic red pocket knife, made in Switzerland. It has a large blade and a small one, a can opener, a bottle opener, two screwdrivers, a corkscrew, a punch, tweezers and a toothpick. All of that is 3.6 inches long and weighs 2.1 ounces.",
+        "There are models with far more tools, but this one stays slim enough to forget it's in your pocket. The blades don't lock, so go easy when you push with the tip. Victorinox covers it with a lifetime warranty. Pack it in a checked bag when you fly, because knives aren't allowed in the cabin."
+      ],
+      "story": [
+        "In 1884 Karl Elsener opened a knife workshop in Ibach, Switzerland, and his mother Victoria helped him through the early years. Around 1890 the Swiss Army wanted one standard knife for its soldiers, with tools to take care of the new rifle, punch holes in leather and open canned food. Swiss makers couldn't produce that many, so the first 15,000 came from Germany. Elsener helped bring the country's cutlers together, and in 1891 they delivered the first Swiss made ones.",
+        "The soldier's knife was sturdy but heavy. So he designed a lighter one with officers in mind, added a second blade and a corkscrew, and protected the design in June 1897. The corkscrew wasn't only for wine. Back then medicine came in corked bottles too.",
+        "World War II took it around the world. In German it was the Offiziersmesser, the officer's knife. American troops bought the little red knives at their post exchanges and called them Swiss Army knives, and the name stuck. In 1945 the US Army ordered a large batch for those stores, and they became a favorite souvenir to bring home.",
+        "Elsener named the brand Victoria in memory of his mother. When stainless steel arrived, known as inox, the two words became Victorinox. The Museum of Modern Art has had one in its collection since 1977, NASA ordered 50 of a bigger model in 1978, and the company made its 500 millionth in 2017. They still come from Ibach."
       ]
     },
     {
