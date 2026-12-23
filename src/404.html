@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F2F3F1">
+{{ANALYTICS}}<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+{{CSS}}.nf .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:720px){.nf .grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.nf h1{margin-top:10px}
+.nf .why{margin-top:16px}
+.nf .why p{text-wrap:balance}
+</style>
+</head>
+<body>
+
+<header class="top wrap">
+  <a class="wordmark" href="/"><img class="mark" src="/logo-mark.webp" width="40" height="40" alt="">Worth Owning</a>
+  <nav aria-label="Sections">
+    <a href="/#picks">Picks</a>
+    <a href="/#guides">Guides</a>
+    <a href="/#criteria">Criteria</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <article class="guide nf">
+    <header>
+      <p class="meta">Page not found</p>
+      <h1>Nothing here worth owning.</h1>
+      <div class="why"><p>The page may have moved, or the link has a typo. The good stuff is still here.</p></div>
+      <div class="buy"><a class="btn" href="/#picks">See all {{COUNT}} picks</a><a class="g-more" href="/">Go to the home page</a></div>
+    </header>
+    <section class="c-group" aria-labelledby="g0"><h2 id="g0">Start with a good story</h2><ul class="grid">{{CARDS}}</ul></section>
+  </article>
+  {{MORE}}
+</main>
+
+{{FOOTER}}
+</body>
+</html>
