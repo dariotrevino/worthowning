@@ -19,10 +19,10 @@
     }
   ],
   "newest": [
+    "osprey-farpoint-40-travel-pack",
     "filson-rugged-twill-travel-kit",
     "braun-classic-travel-alarm-clock-bc02x",
-    "eagle-creek-pack-it-reveal-cube-set",
-    "victorinox-spartan-swiss-army-knife"
+    "eagle-creek-pack-it-reveal-cube-set"
   ],
   "categories": [
     {
@@ -328,6 +328,28 @@
       "image": "images/travelpro-maxlite-air-v2.webp",
       "old_slugs": [
         "samsonite-proxis-global-carry-on-spinner"
+      ]
+    },
+    {
+      "brand": "Osprey",
+      "name": "Farpoint 40 Travel Pack, Black",
+      "slug": "osprey-farpoint-40-travel-pack",
+      "cat": "carry",
+      "tags": [
+        "forever",
+        "travel"
+      ],
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0FGXYSZBZ",
+      "image": "images/osprey-farpoint-40-black.webp",
+      "why": [
+        "A backpack that opens like a suitcase. It holds 40 liters and weighs about 3.3 pounds, with a light frame and a real hip belt, so the weight sits on your hips and not only on your shoulders. When you get to the gate, the straps zip away behind a panel and you carry it by the handle.",
+        "It measures about 22 by 14 by 9 inches, sized for US carry-on limits. Some airlines abroad allow less, so check first. Inside it's mostly one big space, which is where packing cubes help. This one has a men's fit, and the Fairview 40 is the women's version. Osprey will repair damage for any reason, free of charge."
+      ],
+      "story": [
+        "Mike Pfotenhauer grew up in Oregon and didn't like how his backpacks fit. His mother taught him to sew, and at 16 he made his own. In 1974 he opened a shop in Santa Cruz, California, in the front of the house he was renting. Hikers and travelers came to him for a custom fit, and he spent several days building each pack.",
+        "Word got around, and he couldn't sew them all himself. He and his wife, Diane Wren, moved to southwest Colorado, where a small team took over the sewing so he could focus on design. Many of them were Navajo women who already knew weaving, and they helped turn a small shop into a company.",
+        "The packs are made overseas now, but the headquarters is still in Cortez, Colorado. So is the old promise. Osprey says it will fix a pack whether it was made in 1974 or yesterday."
       ]
     },
     {
