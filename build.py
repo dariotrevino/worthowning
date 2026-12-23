@@ -8,6 +8,7 @@ Writes:
   guides/<slug>/index.html   one page per guide in guides.json
   collections/<slug>/index.html  one page per list in collections.json
   picks/<slug>/index.html    one page per pick (plus a redirect for each "old_slugs" entry)
+  404.html                   shown by GitHub Pages for any address that doesn't exist
   sitemap.xml, robots.txt
 
 Each pick's "why" is a list of paragraphs in your own words. A pick with no
@@ -46,6 +47,7 @@ HOME = open("src/page.html", encoding="utf-8").read()
 PRODUCT = open("src/product.html", encoding="utf-8").read()
 GUIDE = open("src/guide.html", encoding="utf-8").read()
 COLLECTION = open("src/collection.html", encoding="utf-8").read()
+NOT_FOUND = open("src/404.html", encoding="utf-8").read()
 guides = json.load(open("guides.json", encoding="utf-8"))["guides"]
 collections = json.load(open("collections.json", encoding="utf-8"))["collections"]
 TAG = data.get("amazon_tag", "")
@@ -565,6 +567,24 @@ for c in collections:
         out = out.replace(k, v)
     os.makedirs("collections/" + c["slug"], exist_ok=True)
     open("collections/%s/index.html" % c["slug"], "w", encoding="utf-8").write(out)
+
+
+# ---------- page not found ----------
+# Served at whatever address was typed, so every link and file in it must start with "/".
+
+out = NOT_FOUND
+for k, v in {
+    "{{TITLE}}": "Page not found · Worth Owning",
+    "{{DESCRIPTION}}": "That page doesn't exist on Worth Owning.",
+    "{{ANALYTICS}}": analytics(),
+    "{{CSS}}": CSS,
+    "{{COUNT}}": str(len(live)),
+    "{{CARDS}}": "".join("<li>%s</li>" % card(by_slug[h["slug"]], lazy=False) for h in data["home_stories"]),
+    "{{MORE}}": guide_list(guides, "Or read a guide", "more-guides"),
+    "{{FOOTER}}": FOOTER,
+}.items():
+    out = out.replace(k, v)
+open("404.html", "w", encoding="utf-8").write(out)
 
 
 # ---------- sitemap and robots ----------
