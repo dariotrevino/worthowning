@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://worthowning.net/collections/japanese/","url":"https://worthowning.net/collections/japanese/","name":"Japanese design and craft","description":"Japanese picks chosen for quality: kitchen shears, a mandoline, pour over coffee gear, Osaka tools, a Seiko Alpinist and more, with the reasons behind each one.","inLanguage":"en-US","isPartOf":{"@id":"https://worthowning.net/#website"},"mainEntity":{"@type":"ItemList","numberOfItems":13,"itemListElement":[{"@type":"ListItem","position":1,"name":"Kai Seki Magoroku Kitchen Shears","url":"https://worthowning.net/picks/kai-seki-magoroku-kitchen-shears/"},{"@type":"ListItem","position":2,"name":"Benriner No. 64 Mandoline Slicer","url":"https://worthowning.net/picks/benriner-no-64-mandoline-slicer/"},{"@type":"ListItem","position":3,"name":"Zojirushi Neuro Fuzzy Rice Cooker NS-ZCC10, 5.5 Cup","url":"https://worthowning.net/picks/zojirushi-neuro-fuzzy-rice-cooker-ns-zcc10/"},{"@type":"ListItem","position":4,"name":"Kalita Wave 185 Stainless Dripper","url":"https://worthowning.net/picks/kalita-wave-185-stainless-dripper/"},{"@type":"ListItem","position":5,"name":"Snow Peak Ti-Single 450 Cup","url":"https://worthowning.net/picks/snow-peak-ti-single-450-cup/"},{"@type":"ListItem","position":6,"name":"Olfa SVR-2 Stainless Knife","url":"https://worthowning.net/picks/olfa-svr-2-stainless-knife/"},{"@type":"ListItem","position":7,"name":"Engineer PZ-58 Screw Removal Pliers","url":"https://worthowning.net/picks/engineer-pz-58-screw-removal-pliers/"},{"@type":"ListItem","position":8,"name":"Toyo ST-350 Steel 2-Tier Tool Box","url":"https://worthowning.net/picks/toyo-st-350-steel-2-tier-tool-box/"},{"@type":"ListItem","position":9,"name":"Seiko Prospex Alpinist SPB155, 38 mm","url":"https://worthowning.net/picks/seiko-prospex-alpinist-spb155/"},{"@type":"ListItem","position":10,"name":"G-Shock G-Steel GBM2100A-1A2","url":"https://worthowning.net/picks/g-shock-g-steel-gbm2100a-1a2/"},{"@type":"ListItem","position":11,"name":"Green Bell Takumi no Waza Nail Clipper G-1205","url":"https://worthowning.net/picks/green-bell-takumi-no-waza-nail-clipper-g-1205/"},{"@type":"ListItem","position":12,"name":"Comme des Garçons Wonderwood Eau de Parfum 100 ml","url":"https://worthowning.net/picks/comme-des-garcons-wonderwood-eau-de-parfum/"},{"@type":"ListItem","position":13,"name":"Issey Miyake L'Eau d'Issey Pour Homme 125 ml","url":"https://worthowning.net/picks/issey-miyake-leau-dissey-pour-homme/"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Worth Owning","item":"https://worthowning.net/"},{"@type":"ListItem","position":2,"name":"Japanese","item":"https://worthowning.net/collections/japanese/"}]}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7B37GYLTFW"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-7B37GYLTFW");</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-7B37GYLTFW");["click","auxclick"].forEach(function(t){document.addEventListener(t,function(v){var a=v.button<2&&v.target.closest&&v.target.closest("a[data-pick]");if(a)gtag("event","store_click",{content_id:a.dataset.pick,content_type:a.dataset.spot,transport_type:"beacon"})})});</script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -237,8 +237,7 @@ h2{
   .top nav{gap:12px}
 }
 @media (min-width:860px){
-  .guides ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
-  #more-guides ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .guides ul{grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0 32px}
   .guides li{border-bottom:0}
 }
 #more-guides{margin-top:clamp(64px,9vw,120px);padding-bottom:0}
@@ -355,7 +354,7 @@ h2{
 </main>
 
 <footer class="wrap foot">
-  <p class="notice">Some links are affiliate links, so I may earn a commission if you buy through them. As an Amazon Associate I earn from qualifying purchases. Picks are chosen for quality, based on reviews, materials and the maker's track record. This site uses Google Analytics to count visits.</p>
+  <p class="notice">Some links are affiliate links, so I may earn a commission if you buy through them. As an Amazon Associate I earn from qualifying purchases. Picks are chosen for quality, based on reviews, materials and the maker's track record. This site uses Google Analytics to count visits and clicks on store links.</p>
   <p class="lists">Lists: <a href="/collections/japanese/">Japanese</a>, <a href="/collections/stainless-steel/">Stainless steel</a>, <a href="/collections/buy-it-forever/">Buy it forever</a>, <a href="/collections/kitchen/">Kitchen</a>, <a href="/collections/travel/">Travel</a></p>
   <div class="foot-row"><a class="wordmark" href="/"><img class="mark" src="/logo-mark.webp" width="32" height="32" alt="">Worth Owning</a><span>© 2026 · worthowning.net</span></div>
 </footer>

@@ -1,6 +1,137 @@
 {
   "guides": [
     {
+      "slug": "how-to-pack-for-a-week-in-one-carry-on",
+      "label": "Packing",
+      "title": "How to Pack for a Week in One Carry-On",
+      "h1": "How to pack for a week in one carry-on",
+      "card": "Two bags that fit the overhead bin, how to divide the space, and what security won't let through.",
+      "description": "How to pack for a week in one carry-on: which bag to choose, what airlines measure and weigh, how to divide the space, and what TSA won't let through.",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "intro": [
+        "A week fits in one carry-on if you pack for five days and do laundry once. The bag sets the limit, so start there, then give everything inside it a place.",
+        "Airlines can check two things. The first is size: United allows 22 by 14 by 9 inches, counting the wheels and handle. The second is weight: Lufthansa stops at 8 kilos, about 17.6 pounds, bag included. Look at your ticket too. United's Basic Economy leaves out the carry-on on most trips."
+      ],
+      "table_title": "What the bag leaves you",
+      "table": {
+        "head": [
+          "Bag",
+          "Empty",
+          "Left to pack at 8 kilos"
+        ],
+        "rows": [
+          {
+            "slug": "osprey-farpoint-40-travel-pack",
+            "cells": [
+              "Osprey Farpoint 40",
+              "3.3 lb",
+              "About 14 lb"
+            ]
+          },
+          {
+            "slug": "travelpro-maxlite-air-v2-hardside-carry-on",
+            "cells": [
+              "Travelpro Maxlite Air V2",
+              "6.4 lb",
+              "About 11 lb"
+            ]
+          }
+        ]
+      },
+      "items": [
+        {
+          "slug": "osprey-farpoint-40-travel-pack",
+          "heading": "If you'll carry it: Osprey Farpoint 40",
+          "text": [
+            "Pick the backpack if your trip has stairs, trains or old streets in it. It weighs about half what the suitcase below does, and that matters when an airline puts your bag on a scale.",
+            "It opens flat like a suitcase, so you pack in layers and don't dig from the top. Inside it's mostly one big space, so plan on something to divide it."
+          ]
+        },
+        {
+          "slug": "travelpro-maxlite-air-v2-hardside-carry-on",
+          "heading": "If you'll roll it: Travelpro Maxlite Air V2",
+          "text": [
+            "Pick the suitcase if your trip is airport, car, hotel. The wheels do the work, and the hard shell protects what's inside when the bin gets crowded.",
+            "It expands 2 inches, but then it's over the limit. Save that for a trip home when you don't mind checking it."
+          ]
+        },
+        {
+          "slug": "eagle-creek-pack-it-reveal-cube-set",
+          "heading": "Give everything a drawer: packing cubes",
+          "text": [
+            "A simple count for a week: five shirts, two pairs of pants, one warm layer and underwear for five days. Wear the heavy shoes and the jacket on the plane.",
+            "Then split it up. Shirts and pants go in the medium cube, underwear and socks in the small one, and chargers and cables in the extra small. Whatever's left goes flat underneath. These cubes organize clothes and don't squeeze them, so they won't fix packing too much."
+          ]
+        },
+        {
+          "slug": "darn-tough-run-no-show-tab-socks-ultra-lightweight",
+          "heading": "Pack fewer socks: Darn Tough merino",
+          "text": [
+            "Merino dries fast and doesn't hold odor. That means you can wash a pair in the sink at night, and three or four pairs can cover the week.",
+            "These are thin no show running socks, so they go with sneakers. If you're bringing boots, pack something taller."
+          ]
+        },
+        {
+          "slug": "filson-rugged-twill-travel-kit",
+          "heading": "Keep the liquids together: Filson travel kit",
+          "text": [
+            "TSA gives you one quart size bag for liquids, gels, creams and pastes, and each container has to be 3.4 ounces or less. Toothpaste counts. Keep that bag at the top of the kit so it comes out in one move.",
+            "This kit holds 5 liters, which is a lot. It makes sense in the suitcase. In a full backpack, a smaller pouch is the better choice."
+          ]
+        },
+        {
+          "slug": "stanley-quick-flip-go-bottle-36-oz",
+          "heading": "Fill it after security: Stanley Quick Flip",
+          "text": [
+            "Carry the bottle through empty and fill it on the other side. The spout opens with one hand, which helps when the other one is holding a bag.",
+            "At 36 ounces it's a big bottle, so don't pack it. Carry it, or leave it home if you're counting every pound."
+          ]
+        },
+        {
+          "slug": "braun-classic-travel-alarm-clock-bc02x",
+          "heading": "The one small extra: Braun travel clock",
+          "text": [
+            "It's about 2.2 inches on each side, and it means your phone can charge across the room. The alarm starts soft and gets louder until you turn it off.",
+            "It takes one AA battery, which isn't in the box. Put one in before you leave."
+          ]
+        }
+      ],
+      "outro_title": "What to leave at home",
+      "outro": [
+        "The pocket knives on this site can't fly in a carry-on. TSA allows them in checked bags only. A safety razor can go through without its blade, so bring the handle and buy blades when you land.",
+        "Rules change, and the officer at the checkpoint has the last word. These were checked on December 23, 2026, so look at your airline's page before you fly."
+      ],
+      "sources": [
+        {
+          "name": "United carry-on bags",
+          "url": "https://www.united.com/en/us/fly/baggage/carry-on-bags.html"
+        },
+        {
+          "name": "Lufthansa carry-on baggage",
+          "url": "https://www.lufthansa.com/us/en/carry-on-baggage"
+        },
+        {
+          "name": "TSA liquids rule",
+          "url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule"
+        },
+        {
+          "name": "TSA on pocket knives",
+          "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/pocket-knife"
+        },
+        {
+          "name": "TSA on safety razors",
+          "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/safety-razor-blades-allowed-without-blade"
+        }
+      ],
+      "share": [
+        "osprey-farpoint-40-travel-pack",
+        "filson-rugged-twill-travel-kit",
+        "eagle-creek-pack-it-reveal-cube-set",
+        "braun-classic-travel-alarm-clock-bc02x"
+      ]
+    },
+    {
       "slug": "japanese-tools-worth-owning",
       "label": "Japanese tools",
       "title": "7 Japanese Tools Worth Owning",

@@ -123,12 +123,13 @@ def filter_url(f):
     return "/#" + f
 
 def buy_button(p, bid=""):
-    # The id tells the two buttons on a pick page apart in Google Analytics.
+    # data-pick and data-spot are what analytics() reports when the button is clicked.
     url, rel, paid = store_link(p)
-    return ('<a class="btn"%s href="%s" rel="%s">%s'
+    return ('<a class="btn"%s data-pick="%s" data-spot="%s" href="%s" rel="%s">%s'
             '<svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2 8 8 2M3.2 2H8v4.8" '
             'fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>') % (
-        ' id="%s"' % bid if bid else "", e(url), rel, e(p.get("button") or "View at " + p["store"]))
+        ' id="%s"' % bid if bid else "", e(p["slug"]),
+        {"buy": "pick page", "buy-bar": "phone bar"}.get(bid, "guide"), e(url), rel, e(p.get("button") or "View at " + p["store"]))
 
 def share_image(slug):
     """The picture shown when the page is shared, made by tools/share.js."""
@@ -136,7 +137,7 @@ def share_image(slug):
     if os.path.exists(path):
         return SITE + path
     print("No share image for %s. Run: node tools/share.js %s" % (slug, slug))
-    return SITE + "og-image.png"
+    return SITE + "share/home.jpg"
 
 def json_ld(obj):
     return '<script type="application/ld+json">%s</script>' % (
@@ -148,7 +149,12 @@ def analytics():
         return ""
     return ('<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>\n'
             '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
-            'gtag("js",new Date());gtag("config","%s");</script>\n') % (ga, ga)
+            'gtag("js",new Date());gtag("config","%s");'
+            # Store clicks, by product. content_id and content_type are fields GA4 already reports on.
+            '["click","auxclick"].forEach(function(t){document.addEventListener(t,function(v){'
+            'var a=v.button<2&&v.target.closest&&v.target.closest("a[data-pick]");'
+            'if(a)gtag("event","store_click",{content_id:a.dataset.pick,content_type:a.dataset.spot,transport_type:"beacon"})})});'
+            '</script>\n') % (ga, ga)
 
 def card(p, lazy):
     meta = e(p["brand"]) + (" · " + e(cats[p["cat"]]) if p.get("cat") else "")
@@ -266,7 +272,7 @@ FOOTER = (
     '<span>© 2026 · worthowning.net</span></div>\n'
     '</footer>') % (
     " As an Amazon Associate I earn from qualifying purchases." if TAG else "",
-    " This site uses Google Analytics to count visits." if data.get("ga_id") else "",
+    " This site uses Google Analytics to count visits and clicks on store links." if data.get("ga_id") else "",
     ", ".join('<a href="%s">%s</a>' % (collection_url(c), e(c["label"])) for c in collections))
 
 home = HOME
@@ -287,10 +293,27 @@ open("index.html", "w", encoding="utf-8").write(home)
 
 # ---------- product pages ----------
 
+USE_TAGS = {"travel"}  # tags about what a pick is for, which say more than its category
+linked = dict.fromkeys(by_slug, 0)
+
 def related(p, n=4):
-    same = [q for q in live if q is not p and q.get("cat") == p.get("cat")]
-    rest = [q for q in live if q is not p and q not in same]
-    return (same + rest)[:n]
+    """Picks for the same use first, then the same category, then other shared tags.
+    Ties go to the pick with the fewest links so far, so every pick gets suggested somewhere."""
+    def score(q):
+        shared = set(p.get("tags", [])) & set(q.get("tags", []))
+        return 3 * len(shared & USE_TAGS) + 2 * (q.get("cat") == p.get("cat")) + 0.5 * len(shared - USE_TAGS)
+    best = sorted((q for q in live if q is not p), key=lambda q: (-score(q), linked[q["slug"]]))[:n]
+    for q in best:
+        linked[q["slug"]] += 1
+    return best
+
+def related_heading(p, more):
+    for t in p.get("tags", []):
+        if t in USE_TAGS and all(t in q.get("tags", []) for q in more):
+            return "More for %s" % tags[t].lower()
+    if p.get("cat") and all(q.get("cat") == p["cat"] for q in more[:3]):
+        return "More in %s" % cats[p["cat"]]
+    return "More worth owning"
 
 def describe(p):
     if has_copy(p):
@@ -344,7 +367,7 @@ for p in live:
     more = related(p)
     more_html = ""
     if more:
-        heading = "More in %s" % cats[cat] if cat and all(q.get("cat") == cat for q in more[:3]) else "More worth owning"
+        heading = related_heading(p, more)
         more_html = ('<section class="more" aria-labelledby="more-h"><h2 id="more-h">%s</h2>'
                      '<ul class="grid">%s</ul></section>') % (
             e(heading), "".join("<li>%s</li>" % card(q, lazy=True) for q in more))

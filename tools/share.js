@@ -1,5 +1,5 @@
 // Makes the 1200x630 pictures that show up when someone shares a link:
-//   share/<slug>.jpg for every live pick, guide and collection.
+//   share/<slug>.jpg for every live pick, guide and collection, and share/home.jpg for the home page.
 // Run it after adding a pick or guide, or changing a name or photo, then run build.py:
 //   node tools/share.js            all of them
 //   node tools/share.js some-slug  just the ones named
@@ -46,6 +46,8 @@ const tile = (p, cls = "") => `<div class="tile ${cls}"><img src="${uri(p.image)
 
 const four = slugs => `<div class="four">${slugs.map(s => tile(bySlug[s])).join("")}</div>`;
 const jobs = [
+  { slug: "home", html: page("Japanese craft, steel and travel gear", "A short list of things worth owning",
+    four(["bialetti-moka-express-6-cup", "seiko-prospex-alpinist-spb155", "osprey-farpoint-40-travel-pack", "zippo-brushed-chrome-lighter"])) },
   ...guides.map(g => ({ slug: g.slug, html: page(`Guide · ${g.items.length} picks`, g.h1,
     four(g.share || g.items.slice(0, 4).map(i => i.slug))) })),
   ...collections.map(c => ({ slug: c.slug, html: page(c.label, c.h1, four(c.share)) })),

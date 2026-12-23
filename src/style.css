@@ -206,8 +206,7 @@ h2{
   .top nav{gap:12px}
 }
 @media (min-width:860px){
-  .guides ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
-  #more-guides ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .guides ul{grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0 32px}
   .guides li{border-bottom:0}
 }
 #more-guides{margin-top:clamp(64px,9vw,120px);padding-bottom:0}
