@@ -19,10 +19,10 @@
     }
   ],
   "newest": [
+    "randolph-aviator-sunglasses-matte-chrome",
     "osprey-farpoint-40-travel-pack",
     "filson-rugged-twill-travel-kit",
-    "braun-classic-travel-alarm-clock-bc02x",
-    "eagle-creek-pack-it-reveal-cube-set"
+    "braun-classic-travel-alarm-clock-bc02x"
   ],
   "categories": [
     {
@@ -750,6 +750,29 @@
       "why": [
         "Ultra lightweight no show running socks knit from merino wool, nylon and Lycra at Darn Tough's mills in Vermont. A small tab at the heel guards your Achilles from the shoe collar.",
         "Merino dries fast, breathes, and doesn't hold odor. Darn Tough's unconditional lifetime guarantee means if a pair ever wears through, they replace it."
+      ]
+    },
+    {
+      "brand": "Randolph",
+      "name": "Aviator Sunglasses, Matte Chrome, 55 mm",
+      "slug": "randolph-aviator-sunglasses-matte-chrome",
+      "cat": "wear",
+      "tags": [
+        "forever",
+        "travel"
+      ],
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B07CQ9DDWL",
+      "image": "images/randolph-aviator-matte-chrome.webp",
+      "why": [
+        "The civilian version of the sunglasses Randolph makes for U.S. military pilots, built by hand in Randolph, Massachusetts, from U.S. and imported parts. The frame is matte chrome and the lenses are green glass with full UV protection. The straight arms, called bayonet temples, were designed to slide on under a flight helmet.",
+        "What sets them apart is that they can be fixed. Randolph covers the solder joints for the life of the frame and most other defects for three years, and its workshop will repair a pair for as long as you own it, for a fee. Scratched lenses aren't covered, so use the hard case. This pair isn't polarized, and 55 mm is the regular size."
+      ],
+      "story": [
+        "The sunglasses most people picture on a pilot are teardrop shaped, with wire arms that curl behind the ears. By the 1950s they had a problem. Jet pilots were wearing hard helmets and oxygen masks, and the old glasses didn't work well with either one. So in 1958 the U.S. Air Force wrote a specification for a new pair, the HGU-4/P. The lenses were more rectangular, to work with the helmet and mask, and the arms were straight so they could slip in under the helmet. American Optical made them first.",
+        "Randolph, which makes them for the military today, was started by two Polish immigrants. Jan Waszkiewicz escaped Poland when it was invaded in 1939 and became a navigator for Britain's Royal Air Force. After the war he came to America with his wife, his son, $50 and some kitchen utensils. Stanley Zaleski grew up on a small farm in Poland and spent ten years apart from his father before the family was reunited in Boston in 1957.",
+        "They met at a tool and die shop in South Boston, where Jan was the head toolmaker and Stanley walked in looking for a job. They spent their nights building machines in their basements, and in the early 1970s they opened Randolph Engineering, making parts for other eyewear companies. By the end of the decade they were making eyewear for the military, and in 1982 it hired them directly to make the HGU-4/P.",
+        "During Desert Storm, Randolph says its staff worked three shifts a day, seven days a week, making lenses to fit inside soldiers' gas masks. The company is still family run, now in its third generation, and it still makes the HGU-4/P. The military pair has gray lenses and this one has green, but the shape is the same one the Air Force asked for in 1958."
       ]
     },
     {
