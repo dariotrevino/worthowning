@@ -51,7 +51,7 @@
       "h1": "Things you only buy once",
       "description": "Buy it for life picks: cast iron, one piece hammers, repairable lighters, pocket knives, moka pots and more, and what makes each one last.",
       "intro": [
-        "Things that last usually have at least one of three things in their favor. Some have almost nothing to break: an Estwing hammer is one piece of steel, and an Opinel knife has five parts. Some let you replace what wears out, like the gasket in a Bialetti, the wire cutters on a Leatherman or the elastic on a Ridge wallet. And some come from a maker that stands behind them. Zippo repairs its lighters free for life, and Darn Tough replaces socks that wear through.",
+        "Things that last usually have at least one of three things in their favor. Some have almost nothing to break: an Estwing hammer is one piece of steel, and an Opinel knife has five parts. Some let you replace what wears out, like the gasket in a Bialetti, the wire cutters on a Leatherman or the sole on a Red Wing boot. And some come from a maker that stands behind them. Zippo repairs its lighters free for life, and Darn Tough replaces socks that wear through.",
         "Forever is the goal, not a promise. Cast iron needs drying, maple needs oil and blades need sharpening. A little care is part of the deal."
       ],
       "groups": [
@@ -59,7 +59,8 @@
         {"heading": "Coffee and drinks", "text": "No motors and nothing to plug in.", "picks": ["bialetti-moka-express-6-cup", "kalita-wave-185-stainless-dripper", "snow-peak-ti-single-450-cup", "stanley-classic-legendary-camp-mug", "stanley-textured-everyday-tumbler-20-oz"]},
         {"heading": "Tools", "text": "From Germany, Illinois and Japan.", "picks": ["knipex-cobra-water-pump-pliers-10-in", "estwing-leather-grip-rip-hammer-20-oz", "toyo-st-350-steel-2-tier-tool-box", "engineer-pz-58-screw-removal-pliers", "olfa-svr-2-stainless-knife"]},
         {"heading": "In your pocket", "text": "Small things with long histories, and one modern wallet.", "picks": ["zippo-brushed-chrome-lighter", "opinel-no-8-folding-knife-stainless", "victorinox-spartan-swiss-army-knife", "leatherman-wave-plus", "fisher-space-pen-chrome-astronaut", "ridge-wallet"]},
-        {"heading": "Grooming and socks", "text": "Yes, socks. The guarantee is the reason they're here.", "picks": ["merkur-34c-heavy-duty-safety-razor", "green-bell-takumi-no-waza-nail-clipper-g-1205", "darn-tough-run-no-show-tab-socks-ultra-lightweight"]},
+        {"heading": "Grooming", "text": "Two small metal tools with nothing to plug in.", "picks": ["merkur-34c-heavy-duty-safety-razor", "green-bell-takumi-no-waza-nail-clipper-g-1205"]},
+        {"heading": "On your feet", "text": "Boots you can resole, and socks with a lifetime guarantee.", "picks": ["red-wing-iron-ranger-8111-amber", "darn-tough-run-no-show-tab-socks-ultra-lightweight"]},
         {"heading": "For travel", "text": "All three are guaranteed for the long run.", "picks": ["osprey-farpoint-40-travel-pack", "filson-rugged-twill-travel-kit", "eagle-creek-pack-it-reveal-cube-set"]}
       ],
       "guides": ["everyday-objects-with-a-war-story", "coffee-gear-that-lasts"],
